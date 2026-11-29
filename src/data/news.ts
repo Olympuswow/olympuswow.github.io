@@ -11,7 +11,7 @@ export type NewsItem = {
 export const news: NewsItem[] = [
   {
     slug: 'repack-mists-of-pandaria-proximamente',
-    date: '2026-05-20',
+    date: '2026-11-29',
     image: '/assets/news/mop.svg',
     tag: { es: 'Anuncio', en: 'Announcement' },
     title: { es: 'Próximamente: Repack Mists of Pandaria', en: 'Coming Soon: Mists of Pandaria Repack' },
@@ -36,7 +36,7 @@ export const news: NewsItem[] = [
   },
   {
     slug: 'mercado-negro-olympus',
-    date: '2026-05-15',
+    date: '2026-11-25',
     image: '/assets/news/black-market.svg',
     tag: { es: 'Sistema', en: 'System' },
     title: { es: 'Nuevo: Mercado Negro en Olympus', en: 'New: Black Market in Olympus' },
@@ -63,7 +63,7 @@ export const news: NewsItem[] = [
   },
   {
     slug: 'bienvenido-olympus',
-    date: '2026-05-01',
+    date: '2026-11-20',
     image: '/assets/news/welcome.svg',
     tag: { es: 'Anuncio', en: 'Announcement' },
     title: { es: 'Bienvenido a la nueva web de Olympus WoW', en: 'Welcome to the new Olympus WoW website' },
@@ -86,7 +86,7 @@ export const news: NewsItem[] = [
   },
   {
     slug: 'sistemas-personalizados',
-    date: '2026-04-20',
+    date: '2026-11-15',
     image: '/assets/news/systems.svg',
     tag: { es: 'Sistemas', en: 'Systems' },
     title: { es: 'Sistemas personalizados en desarrollo activo', en: 'Custom systems in active development' },
@@ -109,7 +109,7 @@ export const news: NewsItem[] = [
   },
   {
     slug: 'source-repack-disponibles',
-    date: '2026-04-10',
+    date: '2026-11-10',
     image: '/assets/news/store.svg',
     tag: { es: 'Producto', en: 'Product' },
     title: { es: 'Source y Repack disponibles por WhatsApp', en: 'Source and Repack available via WhatsApp' },
