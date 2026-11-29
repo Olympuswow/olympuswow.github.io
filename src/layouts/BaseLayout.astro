@@ -1,0 +1,128 @@
+---
+import '../styles/global.css';
+import { getUi, switchLocalePath, type Locale } from '../i18n/translations';
+
+interface Props {
+  locale: Locale;
+  title: string;
+  description?: string;
+}
+
+const { locale, title, description = 'Olympus WoW - Servidor, source y repack de Cataclysm 4.3.4.' } = Astro.props;
+const t = getUi(locale);
+const pathname = Astro.url.pathname;
+const esPath = switchLocalePath(pathname, 'es');
+const enPath = switchLocalePath(pathname, 'en');
+const pageTitle = `${title} | Olympus WoW`;
+---
+<!doctype html>
+<html lang={t.lang}>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content={description} />
+    <meta name="google-site-verification" content="X8EVbVy-XwHbsiXO65WfdE3t-slV1BdlMSxBZQRTO0c" />
+    <link rel="icon" href="/favicon.ico" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <title>{pageTitle}</title>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-82TWBMEYFB"></script>
+    <script is:inline>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-82TWBMEYFB');
+    </script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav">
+        <a class="brand" href={locale === 'es' ? '/' : '/en/'}>
+          <img src="/assets/logo.png" alt="Olympus WoW" width="42" height="42" />
+          <span>Olympus<span>WoW</span></span>
+        </a>
+        <button class="menu-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Menu">☰</button>
+        <ul class="nav-links" id="nav-links">
+          {t.nav.map((item) => (
+            <li><a href={item.href} aria-current={pathname === item.href || pathname === item.href.replace(/\/$/, '') ? 'page' : undefined}>{item.label}</a></li>
+          ))}
+        </ul>
+        <div class="nav-actions">
+          <div class="lang-select">
+            <button class="lang-switch" type="button" aria-haspopup="menu" aria-expanded="false" aria-label={locale === 'es' ? 'Seleccionar idioma' : 'Select language'}>
+              <span aria-hidden="true">🌐</span> {locale.toUpperCase()} <span class="lang-caret" aria-hidden="true">▾</span>
+            </button>
+            <ul class="lang-menu" role="menu">
+              <li role="none"><a role="menuitem" href={esPath} aria-current={locale === 'es' ? 'true' : undefined}><span>Español</span><small>ES</small></a></li>
+              <li role="none"><a role="menuitem" href={enPath} aria-current={locale === 'en' ? 'true' : undefined}><span>English</span><small>EN</small></a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </header>
+    <main>
+      <slot />
+    </main>
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <a class="brand" href={locale === 'es' ? '/' : '/en/'}>
+              <img src="/assets/logo.png" alt="Olympus WoW" width="42" height="42" />
+              <span>Olympus<span>WoW</span></span>
+            </a>
+            <p class="muted" style="margin-top:1rem; max-width:36ch;">{t.footer.note}</p>
+          </div>
+          <div>
+            <h4>{locale === 'es' ? 'Navegación' : 'Navigation'}</h4>
+            <ul>
+              {t.nav.map((item) => <li><a href={item.href}>{item.label}</a></li>)}
+            </ul>
+          </div>
+          <div>
+            <h4>{locale === 'es' ? 'Contacto' : 'Contact'}</h4>
+            <ul>
+              <li><a href="https://wa.me/5358160709" target="_blank" rel="noopener noreferrer">WhatsApp: +53 5816 0709</a></li>
+              <li><a href="mailto:jorgeluisramirezlorenzo@gmail.com">jorgeluisramirezlorenzo@gmail.com</a></li>
+              <li><a href="https://discord.com/users/692980061002793010" target="_blank" rel="noopener noreferrer">Discord</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>© 2026 Jorge Luis Ramirez Lorenzo. {t.footer.rights}</span>
+          <span>Cataclysm 4.3.4</span>
+        </div>
+      </div>
+    </footer>
+    <script>
+      const btn = document.querySelector('.menu-toggle');
+      const links = document.querySelector('.nav-links');
+      btn?.addEventListener('click', () => {
+        const open = links?.classList.toggle('open');
+        btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      });
+
+      const langSelect = document.querySelector('.lang-select');
+      const langBtn = langSelect?.querySelector('.lang-switch');
+      langBtn?.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const open = langSelect?.classList.toggle('open');
+        langBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      });
+      document.addEventListener('click', (e) => {
+        if (!langSelect?.contains(e.target)) {
+          langSelect?.classList.remove('open');
+          langBtn?.setAttribute('aria-expanded', 'false');
+        }
+      });
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') {
+          langSelect?.classList.remove('open');
+          langBtn?.setAttribute('aria-expanded', 'false');
+        }
+      });
+    </script>
+  </body>
+</html>

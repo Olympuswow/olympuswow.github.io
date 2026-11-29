@@ -1,0 +1,76 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { whatsappLink } from '../i18n/translations';
+---
+<BaseLayout locale="es" title="Descargas" description="Recursos y descargas de Olympus WoW.">
+  <section class="page-hero">
+    <div class="container">
+      <span class="eyebrow">Descargas</span>
+      <h1>Recursos y descargas</h1>
+      <p class="lead">Recursos públicos, herramientas y accesos del proyecto. Para comprar source o repack comercial, usa WhatsApp.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container grid products">
+      <article class="card product featured">
+        <span class="tag">Repack</span>
+        <h3 style="margin:1rem 0 .2rem; font-size:2rem;">Repack Olympus Cataclysm</h3>
+        <p class="muted">Versión inicial del repack de Olympus Cataclysm 4.3.4. Base funcional para montar tu propio servidor o explorar el proyecto en sus primeras etapas.</p>
+        <ul>
+          <li>OlympusCore 4.3.4 base</li>
+          <li>Todos los módulos personalizados</li>
+          <li>Base de datos preconfigurada</li>
+          <li>Scripts y NPCs incluidos</li>
+        </ul>
+        <div class="kv" style="margin:1rem 0;">
+          <div class="item"><strong>Tamaño</strong>~2.3 GB</div>
+          <div class="item"><strong>Versión</strong>rev. 9f442d7a5dae</div>
+        </div>
+        <a class="btn btn-primary" style="width:100%;" href="https://github.com/Olympuswow/Repack-cata" target="_blank" rel="noopener noreferrer">Descargar Repack</a>
+      </article>
+
+      <article class="card product">
+        <span class="tag">Comercial</span>
+        <h3 style="margin:1rem 0 .2rem; font-size:2rem;">Source / Repack comercial</h3>
+        <p class="muted">Compra directa del source o repack comercial de Olympus WoW con atención personalizada.</p>
+        <ul>
+          <li>Source para desarrollo y personalización</li>
+          <li>Repack listo para producción/pruebas</li>
+          <li>Soporte de venta por WhatsApp</li>
+          <li>Mensaje de compra prellenado</li>
+        </ul>
+        <a class="btn btn-primary" style="width:100%; margin-top:1.25rem;" href={whatsappLink('Hola, quiero comprar source/repack comercial de Olympus WoW.')} target="_blank" rel="noopener noreferrer">Comprar por WhatsApp</a>
+      </article>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0;">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Módulos</span>
+        <h2>Descargas individuales</h2>
+      </div>
+      <div class="grid list-grid">
+        <article class="card list-card">
+          <span class="tag">Release</span>
+          <h3 style="margin-top:.8rem;">Release + DB</h3>
+          <p>Paquete de release y base de datos.</p>
+          <a class="btn btn-secondary" style="margin-top:1rem;" href="https://github.com/Olympuswow/Repack-cata/releases/download/release%2Bdb/RepackCata.7zip" target="_blank" rel="noopener noreferrer">Descargar</a>
+        </article>
+        <article class="card list-card">
+          <span class="tag">Data</span>
+          <h3 style="margin-top:.8rem;">Data</h3>
+          <p>Archivos de data para el servidor.</p>
+          <a class="btn btn-secondary" style="margin-top:1rem;" href="https://drive.google.com/file/d/1R5dYkh4oytOMeG2H2KZ_KDsOjAXxDExk/view?usp=sharing" target="_blank" rel="noopener noreferrer">Descargar</a>
+        </article>
+        <article class="card list-card">
+          <span class="tag">Tool</span>
+          <h3 style="margin-top:.8rem;">Olympus SAI Editor</h3>
+          <p>Editor SAI publicado por el proyecto.</p>
+          <a class="btn btn-secondary" style="margin-top:1rem;" href="https://github.com/Olympuswow/Repack-cata/releases/download/Olympus-SAI-Editor/Olympus-SAI-Editor.zip" target="_blank" rel="noopener noreferrer">Descargar</a>
+        </article>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

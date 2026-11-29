@@ -1,0 +1,44 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+<BaseLayout locale="es" title="Historia" description="Historia del proyecto Olympus Cataclysm.">
+  <section class="page-hero">
+    <div class="container">
+      <span class="eyebrow">Historia</span>
+      <h1>Historia de Olympus Cataclysm</h1>
+      <p class="lead">El origen, la visión y el camino de desarrollo detrás del proyecto.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container grid" style="gap:1.25rem;">
+      <article class="card">
+        <p><strong style="color:var(--gold);">Olympus Cataclysm</strong> es mi proyecto privado de emulación para la expansión Cataclysm 4.3.4, que surgió junto a dos amigos cercanos, <strong>Liosbel</strong> y <strong>Niobel</strong>, en 2021 durante la pandemia de <strong>Covid 19</strong>. La idea nació del deseo de entender y experimentar cómo funciona World of Warcraft a nivel interno, y también como medio de entretenimiento durante ese período.</p>
+        <p>Nuestro objetivo principal era traer un servidor de Cataclysm enfocado en la <strong style="color:var(--gold);">comunidad cubana</strong>, creando un espacio donde los jugadores pudieran disfrutar del juego de manera cercana a la experiencia original, pero adaptada a nuestras necesidades locales.</p>
+        <p>Juntos comenzamos explorando servidores privados existentes, analizando cómo se gestionaban los datos, cómo se programaban los sistemas y cómo se configuraban los distintos módulos. Este proceso nos permitió entender la arquitectura de WoW e identificar oportunidades para mejorar la experiencia, implementar sistemas personalizados y ofrecer un servidor estable y divertido.</p>
+      </article>
+
+      <article class="card">
+        <h2 style="font-size:1.7rem; margin-bottom:1rem;">Aprendizaje y evolución</h2>
+        <p class="muted">Desde los primeros pasos, Olympus Cataclysm se convirtió en un proyecto de aprendizaje y experimentación constante. Cada cambio, módulo o ajuste refleja conocimiento técnico y pasión por recrear una experiencia auténtica de World of Warcraft, adaptada a nuestra comunidad.</p>
+        <p class="muted">Olympus no solo representa un servidor, sino un espacio de experimentación y desarrollo personal. El objetivo ha sido aprender, perfeccionar habilidades técnicas y, al mismo tiempo, crear un entorno funcional y entretenido.</p>
+      </article>
+
+      <article class="card">
+        <h2 style="font-size:1.7rem; margin-bottom:1rem;">Sistemas desarrollados</h2>
+        <div class="grid list-grid" style="margin-top:1rem;">
+          <div class="card list-card"><h3>VIP y suscripción</h3><p>Experiencia mejorada para jugadores con beneficios progresivos.</p></div>
+          <div class="card list-card"><h3>Arenas 1vs1 con MMR</h3><p>Combate balanceado con rating personalizado.</p></div>
+          <div class="card list-card"><h3>Crossfaction PvP/PvE</h3><p>Interacción entre facciones en distintos modos de juego.</p></div>
+          <div class="card list-card"><h3>NPCs personalizados</h3><p>Teleport, boost, profesiones, rates y utilidades.</p></div>
+          <div class="card list-card"><h3>Transmog y títulos PvP</h3><p>Personalización estética y recompensas automáticas.</p></div>
+          <div class="card list-card"><h3>Y más...</h3><p>Mejoras constantes basadas en pruebas y feedback.</p></div>
+        </div>
+      </article>
+
+      <article class="card" style="border-color:var(--line-strong); background:rgba(243,210,122,.04);">
+        <p style="margin:0; font-size:1.1rem;"><em>“Olympus no solo representa un servidor, sino un espacio de experimentación y desarrollo personal. Mi objetivo ha sido aprender, perfeccionar habilidades técnicas y, al mismo tiempo, crear un entorno funcional y entretenido.”</em></p>
+      </article>
+    </div>
+  </section>
+</BaseLayout>

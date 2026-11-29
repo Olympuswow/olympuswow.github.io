@@ -1,0 +1,27 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { systemsEn } from '../../data/systems';
+---
+<BaseLayout locale="en" title="Systems" description="Custom systems for Olympus Cataclysm 4.3.4.">
+  <section class="page-hero">
+    <div class="container">
+      <span class="eyebrow">Systems</span>
+      <h1>Custom systems</h1>
+      <p class="lead">Modules and improvements developed for Olympus Cataclysm, focused on stability, gameplay, and a unique experience.</p>
+    </div>
+  </section>
+  <section class="section">
+    <div class="container grid list-grid">
+      {systemsEn.map((s) => (
+        <article class="card list-card">
+          <div style="display:flex;justify-content:space-between;gap:.5rem;align-items:flex-start;">
+            <div style="font-size:1.6rem; margin-bottom:.5rem;">{s.icon}</div>
+            {s.tag && <span class="tag">{s.tag}</span>}
+          </div>
+          <h3>{s.title}</h3>
+          <p>{s.text}</p>
+        </article>
+      ))}
+    </div>
+  </section>
+</BaseLayout>

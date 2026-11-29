@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0b0f17"/><stop offset="100%" stop-color="#1b1a12"/></linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#f3d27a"/><stop offset="100%" stop-color="#b8892f"/></linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <g stroke="#f3d27a" stroke-opacity=".1" fill="none"><path d="M120 140h960v350H120z"/><path d="M600 140v350"/></g>
+  <g fill="#151923" stroke="url(#gold)" stroke-width="7">
+    <rect x="210" y="190" width="300" height="250" rx="20"/><rect x="690" y="190" width="300" height="250" rx="20"/>
+  </g>
+  <g fill="url(#gold)" font-family="Georgia,serif" text-anchor="middle">
+    <text x="360" y="295" font-size="44" font-weight="700">SOURCE</text><text x="840" y="295" font-size="44" font-weight="700">REPACK</text>
+    <text x="360" y="360" font-size="24" fill="#b9c7de" font-family="Arial,sans-serif">Desarrollo</text>
+    <text x="840" y="360" font-size="24" fill="#b9c7de" font-family="Arial,sans-serif">Listo para montar</text>
+    <text x="600" y="515" font-size="56" font-weight="700">TIENDA OLYMPUS</text>
+    <text x="600" y="555" font-size="26" fill="#b9c7de" font-family="Arial,sans-serif" letter-spacing="3">COMPRA DIRECTA POR WHATSAPP</text>
+  </g>
+</svg>

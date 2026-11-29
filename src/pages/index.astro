@@ -1,0 +1,143 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { getUi, whatsappLink } from '../i18n/translations';
+import { getNews, formatNewsDate } from '../data/news';
+
+const locale = 'es';
+const t = getUi(locale);
+const latest = getNews(locale).slice(0, 4);
+const [featured, ...rest] = latest;
+---
+<BaseLayout locale={locale} title="Inicio" description="Olympus WoW: servidor privado Cataclysm 4.3.4, sistemas personalizados, source y repack.">
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">{t.hero.eyebrow}</span>
+        <h1>{t.hero.title}</h1>
+        <p class="lead" style="font-size:1.35rem; color:var(--text); margin-bottom:.6rem; font-weight:600;">{t.hero.subtitle}</p>
+        <p class="lead">{t.hero.description}</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="/tienda">{t.hero.primaryCta}</a>
+          <a class="btn btn-secondary" href="/sistemas">{t.hero.secondaryCta}</a>
+        </div>
+        <div class="stats">
+          {t.hero.stats.map((stat) => (
+            <div class="stat"><strong>{stat.value}</strong><span>{stat.label}</span></div>
+          ))}
+        </div>
+      </div>
+      <div class="hero-panel">
+        <div class="hero-art card">
+          <img src="/assets/logo.png" alt="Olympus logo" loading="eager" />
+        </div>
+        <div class="hero-float">
+          <strong>Proyecto activo</strong>
+          <span class="muted">Noticias, sistemas y desarrollo constante.</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0;">
+    <div class="container">
+      <div class="banner">
+        <div>
+          <span class="tag">Anuncio</span>
+          <h3 style="margin:.6rem 0 0; font-size:1.6rem;">Lleva Olympus a tu propio servidor</h3>
+          <p>Consigue el Repack por 30 USD o el Source por 200 USD con soporte directo por WhatsApp.</p>
+          <a class="btn btn-primary" href={whatsappLink('Hola, quiero información sobre el Repack o Source de Olympus WoW.')} style="margin-top:1rem;">Consultar por WhatsApp</a>
+        </div>
+        <div class="banner-media">
+          <img src="/assets/promo-banner.svg" alt="Olympus WoW Source y Repack" loading="lazy" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Noticias</span>
+        <h2>{t.sections.news}</h2>
+        <p class="lead">{t.sections.newsLead}</p>
+      </div>
+
+      {featured && (
+        <a class="card news-featured" href={featured.href} style="margin-bottom:1.25rem;text-decoration:none;">
+          <div>
+            <span class="tag">{featured.tag}</span>
+            <h3 style="font-size:clamp(1.6rem,3vw,2.6rem);margin:1rem 0 .5rem;">{featured.title}</h3>
+            <p class="muted">{featured.excerpt}</p>
+            <p class="muted" style="font-size:.9rem;margin-top:1rem;">{formatNewsDate(featured.date, locale)} · Leer más →</p>
+          </div>
+          <div style="border-radius:14px;overflow:hidden;border:1px solid var(--line);aspect-ratio:16/10;min-height:220px;"><img src={featured.image || '/assets/logo.png'} alt={featured.title} loading="lazy" style="width:100%;height:100%;object-fit:cover;" /></div>
+        </a>
+      )}
+
+      <div class="grid news-grid">
+        {rest.map((item) => (
+          <a class="card news-card" href={item.href} style="text-decoration:none;padding:0;overflow:hidden;">
+            <div style="aspect-ratio:16/9;border-bottom:1px solid var(--line);"><img src={item.image || '/assets/logo.png'} alt={item.title} loading="lazy" style="width:100%;height:100%;object-fit:cover;" /></div>
+            <div style="padding:1.25rem;display:flex;flex-direction:column;gap:.6rem;height:100%;">
+              <span class="tag" style="width:fit-content;">{item.tag}</span>
+              <h3 style="margin:0;">{item.title}</h3>
+              <p style="margin:0;">{item.excerpt}</p>
+              <span class="muted" style="margin-top:auto;font-size:.85rem;">{formatNewsDate(item.date, locale)}</span>
+            </div>
+          </a>
+        ))}
+      </div>
+      <div style="margin-top:1.5rem; text-align:center;">
+        <a class="btn btn-secondary" href="/noticias">{t.sections.allNews}</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0;">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Comunidad</span>
+        <h2>{t.sections.services}</h2>
+        <p class="lead">{t.sections.servicesLead}</p>
+      </div>
+      <div class="grid spotlight">
+        <article class="card">
+          <div class="icon">🛒</div>
+          <h3>Tienda</h3>
+          <p class="muted">Source y repack disponibles con atención directa por WhatsApp.</p>
+          <a class="btn btn-secondary" href="/tienda" style="margin-top:1rem;">Ir a tienda</a>
+        </article>
+        <article class="card">
+          <div class="icon">💬</div>
+          <h3>Soporte</h3>
+          <p class="muted">Consulta rápida para ventas, dudas o coordinación del proyecto.</p>
+          <a class="btn btn-secondary" href={whatsappLink('Hola, quiero información sobre Olympus WoW.')} target="_blank" rel="noopener noreferrer" style="margin-top:1rem;">WhatsApp</a>
+        </article>
+        <article class="card">
+          <div class="icon">📜</div>
+          <h3>Changelog</h3>
+          <p class="muted">Sigue el progreso real del proyecto con el historial completo de cambios.</p>
+          <a class="btn btn-secondary" href="/cambios" style="margin-top:1rem;">Ver cambios</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0;">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Identidad</span>
+        <h2>{t.sections.spotlight}</h2>
+      </div>
+      <div class="grid spotlight">
+        {t.spotlight.map((item) => (
+          <article class="card">
+            <div class="icon">{item.icon}</div>
+            <h3>{item.title}</h3>
+            <p class="muted">{item.text}</p>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+</BaseLayout>

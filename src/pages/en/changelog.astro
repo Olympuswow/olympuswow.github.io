@@ -1,0 +1,47 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+---
+<BaseLayout locale="en" title="Changelog" description="Olympus WoW changelogs and updates.">
+  <section class="page-hero">
+    <div class="container">
+      <span class="eyebrow">Changelog</span>
+      <h1>Changes & updates</h1>
+      <p class="lead">Public commit history for the project. Loaded from the repository changelog feed.</p>
+    </div>
+  </section>
+  <section class="section">
+    <div class="container">
+      <div id="changelog-status" class="card muted">Loading commits...</div>
+      <div id="changelog-list" class="grid" style="margin-top:1rem;"></div>
+    </div>
+  </section>
+  <script is:inline>
+    (function () {
+      const status = document.getElementById('changelog-status');
+      const list = document.getElementById('changelog-list');
+      const esc = (s='') => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+      function safeParse(text) {
+        const clean = text.replace(/^\uFEFF/, '').replace(/[\u0000-\u0008\u000B\u000C\u000E-\u001F\u007F]/g, '');
+        try { return JSON.parse(clean); } catch (e) {
+          const fixed = clean.replace(/\\(?!["\\/bfnrt]|u[0-9a-fA-F]{4})/g, '\\\\');
+          return JSON.parse(fixed);
+        }
+      }
+      fetch('https://jorge990125.github.io/changelogs/commits.json')
+        .then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.text(); })
+        .then(t => safeParse(t))
+        .then(commits => {
+          if (!Array.isArray(commits) || !commits.length) throw new Error('No data');
+          commits.sort((a, b) => (new Date(b.date).getTime() || 0) - (new Date(a.date).getTime() || 0));
+          status.innerHTML = '<span class="tag">' + commits.length + '</span> commits · full history';
+          list.innerHTML = commits.map(c => {
+            const date = new Date(c.date);
+            const ds = isNaN(date) ? '' : date.toLocaleDateString('en-US', { year:'numeric', month:'short', day:'2-digit' });
+            const files = Array.isArray(c.files) ? c.files.length : 0;
+            return `<article class="card"><div style="display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:.6rem;"><span class="tag">${esc((c.commit||'').slice(0,7))}</span><span class="muted" style="font-size:.85rem">${ds}</span><span class="muted" style="font-size:.85rem">${esc(c.author||'')}</span></div><h3 style="font-size:1.05rem;margin-bottom:.4rem;">${esc(c.message||'')}</h3><p class="muted" style="margin:0;font-size:.9rem">${files} file(s) changed</p></article>`;
+          }).join('');
+        })
+        .catch(e => { status.textContent = 'Could not load changelog. ' + e.message; console.error(e); });
+    })();
+  </script>
+</BaseLayout>

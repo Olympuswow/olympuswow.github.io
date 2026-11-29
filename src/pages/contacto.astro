@@ -1,0 +1,36 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { whatsappLink } from '../i18n/translations';
+---
+<BaseLayout locale="es" title="Contacto" description="Contacta con Olympus WoW para compras y soporte.">
+  <section class="page-hero">
+    <div class="container">
+      <span class="eyebrow">Contacto</span>
+      <h1>Hablemos</h1>
+      <p class="lead">Para comprar source/repack o consultar por servicios, el canal principal es WhatsApp.</p>
+    </div>
+  </section>
+  <section class="section">
+    <div class="container grid products">
+      <article class="card">
+        <span class="tag">Principal</span>
+        <h3 style="margin-top:.8rem;">WhatsApp</h3>
+        <p class="muted">Respuesta directa para ventas, precios y soporte.</p>
+        <div class="kv" style="margin:1.2rem 0;">
+          <div class="item"><strong>Número</strong>+53 5816 0709</div>
+          <div class="item"><strong>Uso</strong>Ventas y consultas</div>
+        </div>
+        <a class="btn btn-primary" href={whatsappLink('Hola, quiero información sobre Olympus WoW.')} target="_blank" rel="noopener noreferrer">Abrir WhatsApp</a>
+      </article>
+      <article class="card">
+        <span class="tag">Otros canales</span>
+        <h3 style="margin-top:.8rem;">Email y Discord</h3>
+        <p class="muted">Canales alternativos para contacto o seguimiento.</p>
+        <div class="kv" style="margin:1.2rem 0;">
+          <div class="item"><strong>Email</strong><a href="mailto:jorgeluisramirezlorenzo@gmail.com">jorgeluisramirezlorenzo@gmail.com</a></div>
+          <div class="item"><strong>Discord</strong><a href="https://discord.com/users/692980061002793010" target="_blank" rel="noopener noreferrer">Perfil</a></div>
+        </div>
+      </article>
+    </div>
+  </section>
+</BaseLayout>

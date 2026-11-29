@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#070b14"/><stop offset="100%" stop-color="#15243f"/></linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#b8892f"/><stop offset="50%" stop-color="#f3d27a"/><stop offset="100%" stop-color="#b8892f"/></linearGradient>
+    <radialGradient id="g" cx="50%" cy="35%" r="50%"><stop offset="0%" stop-color="#6ee7ff" stop-opacity=".18"/><stop offset="100%" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/><rect width="1200" height="630" fill="url(#g)"/>
+  <g stroke="#f3d27a" stroke-opacity=".14" fill="none"><path d="M80 90h1040v450H80z"/><path d="M110 120h980v390H110z"/></g>
+  <g transform="translate(600 250)" fill="none" stroke="url(#gold)" stroke-width="10">
+    <path d="M0-150 130-75 130 75 0 150 -130 75 -130-75Z" fill="#101827"/>
+    <path d="M0-95 82-47 82 47 0 95 -82 47 -82-47Z" stroke-width="6"/>
+    <path d="M0-55V55M-48-28 48 28M-48 28 48-28" stroke-width="6"/>
+  </g>
+  <g text-anchor="middle" font-family="Georgia,serif" fill="url(#gold)">
+    <text x="600" y="470" font-size="60" font-weight="700">OLYMPUS WOW</text>
+    <text x="600" y="518" font-size="28" fill="#b9c7de" font-family="Arial,sans-serif" letter-spacing="4">NUEVA WEB · BILINGÜE · CATACLYSM 4.3.4</text>
+  </g>
+</svg>

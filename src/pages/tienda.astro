@@ -1,0 +1,39 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { getUi, whatsappLink } from '../i18n/translations';
+const t = getUi('es');
+---
+<BaseLayout locale="es" title="Tienda" description="Compra el source o repack de Olympus WoW por WhatsApp.">
+  <section class="page-hero">
+    <div class="container">
+      <span class="eyebrow">Tienda</span>
+      <h1>Source & Repack</h1>
+      <p class="lead">Elige el producto que necesitas. Todos los botones de compra abren WhatsApp con un mensaje preparado al <strong>+53 5816 0709</strong>.</p>
+    </div>
+  </section>
+  <section class="section">
+    <div class="container grid products">
+      {t.products.map((product, i) => (
+        <article class={`card product ${i === 0 ? 'featured' : ''}`}>
+          <span class="tag">{product.badge}</span>
+          <h3 style="margin:1rem 0 .2rem; font-size:2rem;">{product.name}</h3>
+          <div class="price">{product.price}</div>
+          <p class="muted">{product.description}</p>
+          <ul>{product.features.map((f) => <li>{f}</li>)}</ul>
+          <a class="btn btn-primary" style="margin-top:1.25rem; width:100%;" href={whatsappLink(product.message)} target="_blank" rel="noopener noreferrer">{product.cta}</a>
+        </article>
+      ))}
+    </div>
+  </section>
+  <section class="section" style="padding-top:0;">
+    <div class="container">
+      <div class="banner">
+        <div>
+          <h3 style="margin:0; font-size:1.5rem;">¿Necesitas algo personalizado?</h3>
+          <p>También puedes consultar por servicios, ajustes o soporte relacionado al proyecto.</p>
+        </div>
+        <a class="btn btn-secondary" href={whatsappLink('Hola, quiero consultar por un servicio personalizado de Olympus WoW.')} target="_blank" rel="noopener noreferrer">Consultar</a>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
