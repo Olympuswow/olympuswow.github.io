@@ -158,6 +158,28 @@ h2 { font-size: clamp(1.8rem, 4vw, 3rem); line-height: 1.1; margin-bottom: .75re
 .product ul { padding-left: 1.1rem; color: var(--muted); }
 .product li + li { margin-top: .4rem; }
 .price { font-size: 1.5rem; color: var(--gold); font-family: Cinzel, Georgia, serif; margin: .5rem 0 1rem; }
+.store-card { display: flex; flex-direction: column; transition: transform .25s ease, border-color .25s ease, box-shadow .25s ease; }
+.store-card:hover { transform: translateY(-6px); border-color: var(--line-strong); box-shadow: 0 24px 60px rgba(0,0,0,.5), 0 0 0 1px rgba(243,210,122,.12); }
+.store-top { display: flex; align-items: center; justify-content: space-between; gap: .75rem; margin-bottom: 1rem; }
+.store-stock { font-size: .72rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); padding: .3rem .6rem; border-radius: 999px; background: rgba(255,255,255,.04); border: 1px solid rgba(255,255,255,.08); }
+.store-stock.hot { color: var(--gold); background: rgba(243,210,122,.08); border-color: rgba(243,210,122,.25); }
+.store-name { margin: 0 0 .4rem; font-size: 2rem; }
+.store-price { display: flex; align-items: baseline; gap: .4rem; margin: 1.25rem 0; padding: 1rem 1.25rem; border-radius: 14px; background: linear-gradient(180deg, rgba(243,210,122,.1), rgba(243,210,122,.02)); border: 1px solid rgba(243,210,122,.18); }
+.store-price .amount { font-family: Cinzel, Georgia, serif; font-size: clamp(2.4rem, 5vw, 3.4rem); line-height: 1; color: var(--gold); font-weight: 700; }
+.store-price .currency { font-weight: 800; color: var(--gold-soft); font-size: 1rem; }
+.store-price .period { margin-left: auto; font-size: .8rem; color: var(--muted); font-weight: 600; text-transform: uppercase; letter-spacing: .04em; }
+.store-features { list-style: none; padding: 0; margin: 0; display: grid; gap: .65rem; color: var(--muted); }
+.store-features li { position: relative; padding-left: 1.4rem; }
+.store-features li::before { content: "✓"; position: absolute; left: 0; color: var(--gold); font-weight: 800; }
+.store-meta { display: flex; flex-wrap: wrap; gap: .6rem 1rem; margin: 1.25rem 0 0; padding-top: 1rem; border-top: 1px solid rgba(255,255,255,.06); color: var(--muted); font-size: .85rem; font-weight: 600; }
+.store-buy { margin-top: 1.25rem; width: 100%; font-size: 1rem; }
+.requirements-grid { grid-template-columns: repeat(2, 1fr); }
+.req-table { display: grid; gap: 0; border: 1px solid rgba(255,255,255,.06); border-radius: 12px; overflow: hidden; }
+.req-row { display: grid; grid-template-columns: 1fr 1.4fr; gap: 1rem; padding: .75rem 1rem; font-size: .92rem; border-bottom: 1px solid rgba(255,255,255,.05); }
+.req-row:last-child { border-bottom: 0; }
+.req-row span:first-child { font-weight: 600; }
+.req-head { background: rgba(243,210,122,.06); color: var(--gold); font-size: .78rem; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; }
+.req-head span { font-weight: 700 !important; color: var(--gold); }
 .spotlight { grid-template-columns: repeat(3, 1fr); }
 .spotlight .icon { font-size: 1.7rem; margin-bottom: .5rem; }
 .page-hero { padding: 4.5rem 0 2rem; border-bottom: 1px solid rgba(255,255,255,.05); }
@@ -180,7 +202,7 @@ h2 { font-size: clamp(1.8rem, 4vw, 3rem); line-height: 1.1; margin-bottom: .75re
 .footer-grid a:hover { color: var(--gold); }
 .footer-bottom { display: flex; justify-content: space-between; gap: 1rem; padding-top: 1.5rem; border-top: 1px solid rgba(255,255,255,.05); font-size: .92rem; }
 @media (max-width: 960px) {
-  .hero-grid, .footer-grid, .products, .news-featured { grid-template-columns: 1fr; }
+  .hero-grid, .footer-grid, .products, .news-featured, .requirements-grid { grid-template-columns: 1fr; }
   .news-grid, .spotlight, .list-grid { grid-template-columns: 1fr 1fr; }
   .hero-float { position: static; width: auto; margin-top: 1rem; }
   .hero { padding: 4rem 0 2.5rem; }
@@ -204,6 +226,9 @@ h2 { font-size: clamp(1.8rem, 4vw, 3rem); line-height: 1.1; margin-bottom: .75re
   .hero-actions { flex-direction: column; align-items: stretch; }
   .hero-actions .btn { width: 100%; }
   .card { padding: 1.25rem; }
+  .store-top { flex-direction: column; align-items: flex-start; }
+  .store-price .period { margin-left: 0; width: 100%; }
+  .req-row { grid-template-columns: 1fr; gap: .2rem; }
 }
 @media (max-width: 480px) {
   .container { width: min(calc(100% - 1.25rem), var(--max)); }

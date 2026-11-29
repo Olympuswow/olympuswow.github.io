@@ -1,7 +1,30 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import { getUi, whatsappLink } from '../i18n/translations';
-const t = getUi('es');
+import { whatsappLink } from '../i18n/translations';
+
+const requirements = [
+  {
+    platform: 'Windows (10 / 11)',
+    rows: [
+      ['Visual Studio', '2019 o superior'],
+      ['OpenSSL', '3.x (también compatible 1.1.1)'],
+      ['MySQL', '8.x (también compatible 5.7)'],
+      ['CMake', '3.8 o superior'],
+      ['Boost', '1.74 (también compatible 1.67)'],
+    ],
+  },
+  {
+    platform: 'Linux (Debian 11 / 12)',
+    rows: [
+      ['GCC', '12.2.0 (mínimo 10.2.1)'],
+      ['Clang', '14.0.6 (mínimo 11.0.1)'],
+      ['OpenSSL', '3.x (también compatible 1.1.1)'],
+      ['MySQL', '8.x (también compatible 5.7)'],
+      ['CMake', '3.8 o superior'],
+      ['Boost', '1.74 (también compatible 1.67)'],
+    ],
+  },
+];
 ---
 <BaseLayout locale="es" title="Tienda" description="Compra el source o repack de Olympus WoW por WhatsApp.">
   <section class="page-hero">
@@ -11,20 +34,64 @@ const t = getUi('es');
       <p class="lead">Elige el producto que necesitas. Todos los botones de compra abren WhatsApp con un mensaje preparado al <strong>+53 5816 0709</strong>.</p>
     </div>
   </section>
+
   <section class="section">
-    <div class="container grid products">
-      {t.products.map((product, i) => (
-        <article class={`card product ${i === 0 ? 'featured' : ''}`}>
-          <span class="tag">{product.badge}</span>
-          <h3 style="margin:1rem 0 .2rem; font-size:2rem;">{product.name}</h3>
-          <div class="price">{product.price}</div>
-          <p class="muted">{product.description}</p>
-          <ul>{product.features.map((f) => <li>{f}</li>)}</ul>
-          <a class="btn btn-primary" style="margin-top:1.25rem; width:100%;" href={whatsappLink(product.message)} target="_blank" rel="noopener noreferrer">{product.cta}</a>
-        </article>
-      ))}
+    <div class="container grid products store-products">
+      <article class="card product store-card">
+        <div class="store-top"><span class="tag">Listo para montar</span><span class="store-stock">Entrega digital</span></div>
+        <h3 class="store-name">Olympus Repack</h3>
+        <p class="muted">Repack completo de Cataclysm 4.3.4 con sistemas personalizados, base preconfigurada y enfoque en estabilidad.</p>
+        <div class="store-price"><span class="amount">30</span><span class="currency">USD</span><span class="period">pago único</span></div>
+        <ul class="store-features">
+          <li>Base OlympusCore 4.3.4</li>
+          <li>Módulos y scripts incluidos</li>
+          <li>Base de datos preconfigurada</li>
+          <li>Ideal para pruebas o servidor propio</li>
+        </ul>
+        <div class="store-meta"><span>🛒 Compra directa</span><span>💬 Soporte WhatsApp</span></div>
+        <a class="btn btn-primary store-buy" href={whatsappLink('Hola, quiero comprar el Repack de Olympus WoW (30 USD). ¿Me das información para el pago?')} target="_blank" rel="noopener noreferrer">Comprar por WhatsApp</a>
+      </article>
+
+      <article class="card product featured store-card">
+        <div class="store-top"><span class="tag">Para desarrollo</span><span class="store-stock hot">Más completo</span></div>
+        <h3 class="store-name">Olympus Source</h3>
+        <p class="muted">Código fuente orientado a desarrollo y personalización avanzada, con la base técnica del proyecto Olympus. Usa <strong>Boost.Asio</strong>, ya no ACE.</p>
+        <div class="store-price"><span class="amount">200</span><span class="currency">USD</span><span class="period">pago único</span></div>
+        <ul class="store-features">
+          <li>Base para desarrollo propio</li>
+          <li>Sistemas personalizados incluidos</li>
+          <li>Networking con Boost.Asio (sin ACE)</li>
+          <li>Soporte de venta por WhatsApp</li>
+        </ul>
+        <div class="store-meta"><span>⚙️ Código fuente</span><span>🧰 Stack moderno</span></div>
+        <a class="btn btn-primary store-buy" href={whatsappLink('Hola, quiero comprar el Source de Olympus WoW (200 USD). ¿Me das información para el pago?')} target="_blank" rel="noopener noreferrer">Comprar por WhatsApp</a>
+      </article>
     </div>
   </section>
+
+  <section class="section" style="padding-top:0;">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Tecnología</span>
+        <h2>Requisitos del Source</h2>
+        <p class="lead">Herramientas y versiones recomendadas para compilar y trabajar con el source de Olympus.</p>
+      </div>
+      <div class="grid requirements-grid">
+        {requirements.map((req) => (
+          <article class="card req-card">
+            <h3 style="margin-bottom:1rem;">{req.platform}</h3>
+            <div class="req-table">
+              <div class="req-row req-head"><span>Herramienta</span><span>Versión recomendada</span></div>
+              {req.rows.map(([tool, ver]) => (
+                <div class="req-row"><span>{tool}</span><span class="muted">{ver}</span></div>
+              ))}
+            </div>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
   <section class="section" style="padding-top:0;">
     <div class="container">
       <div class="banner">
