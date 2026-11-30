@@ -1,48 +1,65 @@
 LICENCIA COMERCIAL Y DE DISTRIBUCIÓN - OLYMPUS WOW
 ================================================
 
-Fecha de vigencia: 30 de noviembre de 2026
+Versión: 2026-11-30
 Titular: Jorge Luis Ramirez Lorenzo / Olympus WoW
 Contacto: jorgeluisramirezlorenzo@gmail.com | WhatsApp +53 5816 0709
+Sitio: https://olympuswow.github.io/
 
-1. OBJETO
-Esta licencia regula la compra, entrega y uso de productos digitales comercializados por Olympus WoW, incluyendo Olympus Repack, Olympus Source y Updates del Repack, a través del sitio web y canales oficiales de venta.
+AVISO IMPORTANTE
+Este documento es una plantilla informativa/comercial del proyecto. No constituye asesoría legal individual. Para máxima validez y exigibilidad, debe ser revisado y adaptado por un profesional legal competente en la jurisdicción aplicable.
 
-2. NATURALEZA DEL PROYECTO Y MARCAS DE TERCEROS
-Olympus WoW es un proyecto privado, educativo y de desarrollo. No está afiliado, avalado, patrocinado ni conectado con Blizzard Entertainment ni con World of Warcraft. World of Warcraft, Warcraft, Blizzard y sus marcas, nombres, logos y activos pertenecen a sus respectivos titulares. Esta licencia no transfiere derechos sobre propiedad intelectual de terceros.
+1. OBJETO Y ACEPTACIÓN
+1.1. Esta licencia regula la compra, entrega, acceso y uso de productos digitales comercializados por Olympus WoW: Olympus Repack, Olympus Source y Updates del Repack.
+1.2. Al solicitar, pagar, descargar, recibir o usar los productos, el comprador declara haber leído, comprendido y aceptado esta licencia y los términos publicados en el sitio web.
+1.3. Si el comprador no acepta estos términos, no debe comprar ni usar los productos.
 
-3. CONCESIÓN DE LICENCIA
-Al completar la compra, el comprador recibe una licencia limitada, no exclusiva, no transferible y revocable para uso personal y privado de los archivos entregados, salvo autorización expresa y escrita del titular.
+2. NATURALEZA DEL PROYECTO Y PROPIEDAD DE TERCEROS
+2.1. Olympus WoW es un proyecto privado, educativo y de desarrollo centrado en Cataclysm 4.3.4.
+2.2. Olympus WoW no está afiliado, avalado, patrocinado, autorizado ni conectado con Blizzard Entertainment, Activision Blizzard ni World of Warcraft.
+2.3. World of Warcraft, Warcraft, Blizzard, nombres, logos, marcas, arte, software y activos relacionados pertenecen a sus respectivos titulares. Esta licencia no transfiere derechos sobre propiedad intelectual de terceros.
+2.4. El comprador es responsable de contar con cualquier cliente, licencia, permiso o derecho de terceros requerido por la ley o por los titulares para el uso que realice.
 
-4. RESTRICCIONES
-Queda prohibido, sin autorización escrita:
-- Redistribuir, revender, sublicenciar, compartir públicamente o alojar los archivos.
-- Publicar enlaces de descarga públicos o privados con fines de distribución.
-- Presentar los productos como propios, oficiales o afiliados a terceros.
-- Utilizar los productos para actividades ilegales, fraude, malware o daño a terceros.
+3. PRODUCTOS, ENTREGA Y VERIFICACIÓN
+3.1. Productos actuales y precios de referencia: Olympus Repack (30 USD), Olympus Source (200 USD), Updates del Repack (10 USD). El precio/alcance aplicable es el confirmado al momento de la compra.
+3.2. La entrega es digital y se coordina por canales oficiales. Se considera entregado el producto cuando se proporciona acceso, enlace, archivo o medio de descarga al canal acordado.
+3.3. Updates del Repack: solo para compradores que hayan adquirido previamente el Olympus Repack. Olympus WoW puede solicitar prueba razonable de compra antes de entregar acceso.
+3.4. El comprador debe proporcionar datos correctos y mantener un entorno adecuado para recibir, respaldar y usar los archivos.
 
-5. UPDATES DEL REPACK
-Las actualizaciones del repack solo pueden adquirirse por compradores que hayan adquirido previamente el Olympus Repack. Olympus WoW puede solicitar verificación de compra antes de entregar el acceso.
+4. LICENCIA CONCEDIDA
+4.1. Sujeta al pago confirmado y al cumplimiento de esta licencia, Olympus WoW otorga al comprador una licencia limitada, personal, no exclusiva, no transferible y revocable para uso privado y no comercial de los archivos entregados.
+4.2. No se transfiere la titularidad del código, documentación, diseño, marcas ni activos de terceros.
+4.3. Salvo autorización escrita, el comprador NO puede: redistribuir, revender, sublicenciar, alquilar, prestar comercialmente, publicar, compartir públicamente, alojar para descarga, incluir en paquetes comerciales, ni presentar los productos como propios/oficiales.
+4.4. El Source se entrega para desarrollo propio. Cualquier distribución, cesión a terceros, oferta como servicio o uso comercial derivado requiere autorización escrita previa.
 
-6. PAGOS Y REEMBOLSOS
-Los pagos pueden gestionarse mediante plataformas de terceros (por ejemplo TocoPay, Transfermóvil, EnZona o tarjetas). El comprador acepta las condiciones y riesgos de dichas plataformas. Olympus WoW no controla comisiones, demoras, bloqueos, errores o disputas de terceros.
+5. PAGOS, CONTRACARGOS Y REEMBOLSOS
+5.1. Los pagos pueden realizarse mediante terceros (TocoPay, Transfermóvil, EnZona, tarjetas u otros). El comprador acepta sus condiciones, comisiones, conversiones y riesgos. Olympus WoW no controla dichos servicios.
+5.2. Ventas finales con excepciones limitadas: dada la naturaleza digital e irrevocable de la entrega, las ventas son finales una vez entregado el acceso.
+5.3. No se ofrecen reembolsos por: cambio de opinión, expectativas subjetivas, falta de conocimiento técnico, incompatibilidad con entornos no verificados antes de la compra, uso indebido, modificaciones del comprador o fallos de terceros.
+5.4. Excepciones: se evaluará reembolso, reemplazo o remedio equivalente solo cuando lo exija la ley aplicable, o cuando se acredite razonablemente que (a) no hubo entrega tras pago confirmado; o (b) el producto entregado es materialmente defectuoso o no corresponde sustancialmente a lo adquirido y no puede resolverse mediante soporte razonable, reemplazo o nueva entrega en plazo prudencial.
+5.5. El comprador debe reportar incidencias por canales oficiales dentro de 7 días naturales desde la entrega, con prueba de compra y descripción clara. Antes de iniciar contracargo/disputa, debe intentar resolución directa con Olympus WoW.
+5.6. Contracargos fraudulentos/abusivos o posteriores a la entrega pueden implicar suspensión de soporte, revocación de licencia y conservación de evidencia de entrega/verificación, sin perjuicio de derechos legales.
 
-NO SE REALIZAN REEMBOLSOS. Una vez completada la compra de un producto digital, no habrá devolución de dinero por ningún motivo, incluyendo cambio de opinión, incompatibilidad, falta de conocimiento técnico, uso indebido, problemas con plataformas de pago de terceros o expectativas no cumplidas. Olympus WoW no se hace responsable de reclamaciones, contracargos o consecuencias derivadas de la decisión de compra del usuario, en la medida permitida por la ley aplicable.
+6. USO ACEPTABLE Y CUMPLIMIENTO
+6.1. El comprador debe cumplir la legislación aplicable y no usar los productos para fraude, malware, acceso no autorizado, daño a terceros, infracción de propiedad intelectual o actividades ilícitas.
+6.2. El comprador es responsable de revisar requisitos técnicos, realizar copias de seguridad y proteger sus archivos/credenciales.
 
-7. ENTREGA DIGITAL
-La entrega se realiza por canales digitales coordinados tras la compra y, cuando corresponda, tras la verificación del comprador. El comprador es responsable de proporcionar datos correctos y de conservar copias de seguridad.
+7. SIN GARANTÍAS
+7.1. LOS PRODUCTOS SE ENTREGAN "TAL CUAL" Y "SEGÚN DISPONIBILIDAD".
+7.2. EN LA MEDIDA MÁXIMA PERMITIDA POR LA LEY, NO SE OTORGAN GARANTÍAS EXPRESAS O IMPLÍCITAS, INCLUYENDO COMERCIABILIDAD, IDONEIDAD PARA UN PROPÓSITO PARTICULAR, DISPONIBILIDAD, COMPATIBILIDAD, SEGURIDAD O AUSENCIA DE ERRORES.
 
-8. SIN GARANTÍAS
-LOS PRODUCTOS SE ENTREGAN "TAL CUAL" Y "SEGÚN DISPONIBILIDAD", SIN GARANTÍAS EXPRESAS O IMPLÍCITAS, INCLUYENDO, SIN LIMITACIÓN, GARANTÍAS DE COMERCIABILIDAD, IDONEIDAD PARA UN PROPÓSITO PARTICULAR, DISPONIBILIDAD, COMPATIBILIDAD O AUSENCIA DE ERRORES.
+8. LIMITACIÓN DE RESPONSABILIDAD
+8.1. EN LA MEDIDA MÁXIMA PERMITIDA POR LA LEY, OLYMPUS WOW Y SU TITULAR NO SERÁN RESPONSABLES POR DAÑOS INDIRECTOS, INCIDENTALES, ESPECIALES, CONSECUENCIALES, PUNITIVOS, PÉRDIDA DE DATOS, LUCRO CESANTE, INTERRUPCIÓN DE ACTIVIDAD O RECLAMACIONES DE TERCEROS DERIVADAS DEL USO O IMPOSIBILIDAD DE USO.
+8.2. CUANDO LA LEY NO PERMITA EXCLUIR/LIMITAR CIERTA RESPONSABILIDAD, ESTA SE LIMITARÁ AL MÍNIMO PERMITIDO Y, EN SU CASO, AL IMPORTE EFECTIVAMENTE PAGADO POR EL PRODUCTO ESPECÍFICO QUE ORIGINÓ LA RECLAMACIÓN.
+8.3. Nada de esta licencia excluye responsabilidades que no puedan excluirse legalmente.
 
-9. LIMITACIÓN DE RESPONSABILIDAD
-EN LA MEDIDA MÁXIMA PERMITIDA POR LA LEY, OLYMPUS WOW NO SERÁ RESPONSABLE POR DAÑOS INDIRECTOS, INCIDENTALES, ESPECIALES, CONSECUENCIALES, PÉRDIDA DE DATOS, LUCRO CESANTE, INTERRUPCIÓN DE NEGOCIO O RECLAMACIONES DE TERCEROS DERIVADAS DEL USO O IMPOSIBILIDAD DE USO DE LOS PRODUCTOS O SERVICIOS DE PAGO.
+9. TERMINACIÓN
+9.1. Esta licencia se revoca automáticamente ante incumplimiento material. Tras la revocación, el comprador debe cesar el uso y eliminar copias no autorizadas, sin derecho a reembolso salvo lo exigido por ley.
 
-10. TERMINACIÓN
-Esta licencia se revoca automáticamente si el comprador incumple sus términos. Ante la revocación, el comprador debe cesar el uso y eliminar copias no autorizadas de los archivos, sin derecho a reembolso.
+10. CAMBIOS Y LEY APLICABLE
+10.1. Olympus WoW puede actualizar esta licencia por motivos legales, técnicos o comerciales. La versión vigente será la publicada con fecha de actualización. Los cambios no afectarán retroactivamente compras completadas salvo exigencia legal o beneficio para el comprador.
+10.2. La interpretación se regirá por la legislación aplicable correspondiente, sin perjuicio de normas imperativas de protección al consumidor.
+10.3. Antes de acciones formales, las partes intentarán una resolución de buena fe por canales oficiales.
 
-11. LEY APLICABLE Y ACEPTACIÓN
-La interpretación de esta licencia se realizará conforme a la legislación aplicable que corresponda al titular y al comprador, sin perjuicio de derechos irrenunciables del consumidor cuando existan. Al comprar, descargar o usar los productos, el comprador declara haber leído y aceptado esta licencia.
-
-12. CONTACTO
-Para consultas legales o comerciales: jorgeluisramirezlorenzo@gmail.com | WhatsApp +53 5816 0709
+11. CONTACTO
+jorgeluisramirezlorenzo@gmail.com | WhatsApp +53 5816 0709 | https://olympuswow.github.io/
