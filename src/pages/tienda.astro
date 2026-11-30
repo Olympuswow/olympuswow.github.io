@@ -72,6 +72,30 @@ const requirements = [
   <section class="section" style="padding-top:0;">
     <div class="container">
       <div class="section-head">
+        <span class="eyebrow">Pagos</span>
+        <h2>Métodos de pago</h2>
+        <p class="lead">Paga en USD por <a class="link" href="https://www.tocopay.com/" target="_blank" rel="noopener noreferrer">TocoPay ↗</a> o en CUP con Transfermóvil / EnZona. Las tarjetas se procesan al coordinar la compra por WhatsApp.</p>
+      </div>
+      <div class="grid payment-grid">
+        <article class="card payment-card">
+          <div class="payment-head"><span class="tag">USD</span><h3 style="margin:.6rem 0 0;">Pagos internacionales</h3></div>
+          <p class="muted">Plataforma oficial para pagos en dólares, además de tarjetas internacionales.</p>
+          <div class="pay-chips"><span class="pay-chip">TocoPay</span><span class="pay-chip">Visa</span><span class="pay-chip">Mastercard</span><span class="pay-chip">UnionPay</span></div>
+          <a class="btn btn-secondary" style="margin-top:1rem;" href="https://www.tocopay.com/" target="_blank" rel="noopener noreferrer">Ir a TocoPay ↗</a>
+        </article>
+        <article class="card payment-card">
+          <div class="payment-head"><span class="tag">CUP</span><h3 style="margin:.6rem 0 0;">Pagos nacionales</h3></div>
+          <p class="muted">Transferencias y pagos móviles en moneda nacional, además de tarjetas cubanas.</p>
+          <div class="pay-chips"><span class="pay-chip">Transfermóvil</span><span class="pay-chip">EnZona</span><span class="pay-chip">AIS</span><span class="pay-chip">Tropical</span><span class="pay-chip">BPA</span><span class="pay-chip">Bandec</span><span class="pay-chip">Clásica</span></div>
+          <a class="btn btn-secondary" style="margin-top:1rem;" href={whatsappLink('Hola, quiero pagar en CUP por Transfermóvil, EnZona o tarjeta nacional. ¿Me das los datos?')} target="_blank" rel="noopener noreferrer">Consultar por WhatsApp</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0;">
+    <div class="container">
+      <div class="section-head">
         <span class="eyebrow">Tecnología</span>
         <h2>Requisitos del Source</h2>
         <p class="lead">Herramientas y versiones recomendadas para compilar y trabajar con el source de Olympus.</p>
