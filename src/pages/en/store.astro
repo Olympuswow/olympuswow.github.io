@@ -26,11 +26,11 @@ const requirements = [
   },
 ];
 ---
-<BaseLayout locale="en" title="Store" description="Buy Olympus WoW source or repack via WhatsApp.">
+<BaseLayout locale="en" title="Store" description="Buy Olympus WoW source, repack, or repack updates via WhatsApp.">
   <section class="page-hero">
     <div class="container">
       <span class="eyebrow">Store</span>
-      <h1>Source & Repack</h1>
+      <h1>Source, Repack & Updates</h1>
       <p class="lead">Pick the product you need. All purchase buttons open WhatsApp with a prefilled message to <strong>+53 5816 0709</strong>.</p>
     </div>
   </section>
@@ -65,6 +65,22 @@ const requirements = [
         </ul>
         <div class="store-meta"><span>⚙️ Source code</span><span>🧰 Modern stack</span></div>
         <a class="btn btn-primary store-buy" href={whatsappLink('Hi, I want to buy the Olympus WoW Source (200 USD). Can you share payment details?')} target="_blank" rel="noopener noreferrer">Buy on WhatsApp</a>
+      </article>
+
+      <article class="card product store-card">
+        <div class="store-top"><span class="tag">Existing buyers only</span><span class="store-stock">Verified access</span></div>
+        <h3 class="store-name">Repack Updates</h3>
+        <p class="muted">Update package for the Olympus Repack. Available only to customers who already purchased the repack; purchase will be verified before access is delivered.</p>
+        <p class="store-note">🔒 Not sold to users without a previous Repack purchase.</p>
+        <div class="store-price"><span class="amount">10</span><span class="currency">USD</span><span class="period">one-time</span></div>
+        <ul class="store-features">
+          <li>Olympus Repack updates</li>
+          <li>Published fixes and improvements</li>
+          <li>Digital delivery coordinated on WhatsApp</li>
+          <li>Requires previous Repack purchase</li>
+        </ul>
+        <div class="store-meta"><span>🔒 Existing buyers only</span><span>💬 WhatsApp verification</span></div>
+        <a class="btn btn-secondary store-buy" href={whatsappLink('Hi, I already bought the Olympus WoW Repack and want to request the updates (10 USD). How can I verify my purchase?')} target="_blank" rel="noopener noreferrer">Request updates on WhatsApp</a>
       </article>
     </div>
   </section>

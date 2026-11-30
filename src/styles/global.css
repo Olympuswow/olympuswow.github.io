@@ -153,6 +153,7 @@ h2 { font-size: clamp(1.8rem, 4vw, 3rem); line-height: 1.1; margin-bottom: .75re
 .banner-media { border-radius: 10px; overflow: hidden; border: 1px solid var(--line); height: 120px; }
 .banner-media img { width: 100%; height: 100%; object-fit: cover; display: block; }
 .products { grid-template-columns: repeat(2, 1fr); }
+.store-products { grid-template-columns: repeat(3, 1fr); }
 .product { position: relative; overflow: hidden; }
 .product.featured { border-color: var(--line-strong); background: linear-gradient(180deg, rgba(243,210,122,.08), transparent 30%), var(--bg-card-strong); }
 .product ul { padding-left: 1.1rem; color: var(--muted); }
@@ -160,6 +161,7 @@ h2 { font-size: clamp(1.8rem, 4vw, 3rem); line-height: 1.1; margin-bottom: .75re
 .price { font-size: 1.5rem; color: var(--gold); font-family: Cinzel, Georgia, serif; margin: .5rem 0 1rem; }
 .store-card { display: flex; flex-direction: column; transition: transform .25s ease, border-color .25s ease, box-shadow .25s ease; }
 .store-card:hover { transform: translateY(-6px); border-color: var(--line-strong); box-shadow: 0 24px 60px rgba(0,0,0,.5), 0 0 0 1px rgba(243,210,122,.12); }
+.store-note { margin: .75rem 0 0; color: var(--gold); font-size: .86rem; font-weight: 700; }
 .store-top { display: flex; align-items: center; justify-content: space-between; gap: .75rem; margin-bottom: 1rem; }
 .store-stock { font-size: .72rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); padding: .3rem .6rem; border-radius: 999px; background: rgba(255,255,255,.04); border: 1px solid rgba(255,255,255,.08); }
 .store-stock.hot { color: var(--gold); background: rgba(243,210,122,.08); border-color: rgba(243,210,122,.25); }
@@ -212,6 +214,9 @@ h2 { font-size: clamp(1.8rem, 4vw, 3rem); line-height: 1.1; margin-bottom: .75re
 .footer-grid li + li { margin-top: .45rem; }
 .footer-grid a:hover { color: var(--gold); }
 .footer-bottom { display: flex; justify-content: space-between; gap: 1rem; padding-top: 1.5rem; border-top: 1px solid rgba(255,255,255,.05); font-size: .92rem; }
+@media (max-width: 1120px) {
+  .store-products { grid-template-columns: repeat(2, 1fr); }
+}
 @media (max-width: 960px) {
   .hero-grid, .footer-grid, .products, .news-featured, .requirements-grid, .payment-grid { grid-template-columns: 1fr; }
   .news-grid, .spotlight, .list-grid { grid-template-columns: 1fr 1fr; }

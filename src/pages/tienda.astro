@@ -26,11 +26,11 @@ const requirements = [
   },
 ];
 ---
-<BaseLayout locale="es" title="Tienda" description="Compra el source o repack de Olympus WoW por WhatsApp.">
+<BaseLayout locale="es" title="Tienda" description="Compra el source, repack o actualizaciones del repack de Olympus WoW por WhatsApp.">
   <section class="page-hero">
     <div class="container">
       <span class="eyebrow">Tienda</span>
-      <h1>Source & Repack</h1>
+      <h1>Source, Repack & Updates</h1>
       <p class="lead">Elige el producto que necesitas. Todos los botones de compra abren WhatsApp con un mensaje preparado al <strong>+53 5816 0709</strong>.</p>
     </div>
   </section>
@@ -65,6 +65,22 @@ const requirements = [
         </ul>
         <div class="store-meta"><span>⚙️ Código fuente</span><span>🧰 Stack moderno</span></div>
         <a class="btn btn-primary store-buy" href={whatsappLink('Hola, quiero comprar el Source de Olympus WoW (200 USD). ¿Me das información para el pago?')} target="_blank" rel="noopener noreferrer">Comprar por WhatsApp</a>
+      </article>
+
+      <article class="card product store-card">
+        <div class="store-top"><span class="tag">Solo compradores</span><span class="store-stock">Acceso verificado</span></div>
+        <h3 class="store-name">Updates del Repack</h3>
+        <p class="muted">Paquete de actualizaciones para el Olympus Repack. Disponible únicamente para quienes ya compraron el repack; la compra se verificará antes de entregar el acceso.</p>
+        <p class="store-note">🔒 No se vende a usuarios sin compra previa del Repack.</p>
+        <div class="store-price"><span class="amount">10</span><span class="currency">USD</span><span class="period">pago único</span></div>
+        <ul class="store-features">
+          <li>Actualizaciones del Olympus Repack</li>
+          <li>Correcciones y mejoras publicadas</li>
+          <li>Entrega digital coordinada por WhatsApp</li>
+          <li>Requiere compra previa del Repack</li>
+        </ul>
+        <div class="store-meta"><span>🔒 Solo compradores</span><span>💬 Verificación por WhatsApp</span></div>
+        <a class="btn btn-secondary store-buy" href={whatsappLink('Hola, ya compré el Repack de Olympus WoW y quiero solicitar las actualizaciones (10 USD). ¿Cómo verifico la compra?')} target="_blank" rel="noopener noreferrer">Solicitar updates por WhatsApp</a>
       </article>
     </div>
   </section>
