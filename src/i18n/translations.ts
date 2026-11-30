@@ -91,6 +91,9 @@ export const ui = {
     footer: {
       rights: 'Todos los derechos reservados.',
       note: 'Olympus Cataclysm · 4.3.4 · Proyecto educativo y de desarrollo.',
+      legalTitle: 'Términos y condiciones',
+      legalSummary: 'Proyecto privado no afiliado a Blizzard. World of Warcraft y sus marcas pertenecen a sus titulares. Uso bajo tu propia responsabilidad; sin garantías ni soporte oficial.',
+      legalLink: 'Leer términos completos',
     },
   },
   en: {
@@ -180,6 +183,9 @@ export const ui = {
     footer: {
       rights: 'All rights reserved.',
       note: 'Olympus Cataclysm · 4.3.4 · Educational and development project.',
+      legalTitle: 'Terms and conditions',
+      legalSummary: 'Private project not affiliated with Blizzard. World of Warcraft and its marks belong to their respective owners. Use at your own risk; no warranties or official support.',
+      legalLink: 'Read full terms',
     },
   },
 } as const;
@@ -200,6 +206,7 @@ const esToEn: Record<string, string> = {
   '/descargas': '/en/downloads',
   '/cambios': '/en/changelog',
   '/contacto': '/en/contact',
+  '/terminos': '/en/terms',
   '/noticias': '/en/news',
 };
 const enToEs = Object.fromEntries(Object.entries(esToEn).map(([es, en]) => [en, es]));

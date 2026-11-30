@@ -13,6 +13,7 @@ const t = getUi(locale);
 const pathname = Astro.url.pathname;
 const esPath = switchLocalePath(pathname, 'es');
 const enPath = switchLocalePath(pathname, 'en');
+const termsHref = locale === 'es' ? '/terminos' : '/en/terms';
 const pageTitle = `${title} | Olympus WoW`;
 ---
 <!doctype html>
@@ -89,6 +90,11 @@ const pageTitle = `${title} | Olympus WoW`;
               <li><a href="https://discord.com/users/692980061002793010" target="_blank" rel="noopener noreferrer">Discord</a></li>
             </ul>
           </div>
+        </div>
+        <div class="footer-legal">
+          <h4>{t.footer.legalTitle}</h4>
+          <p>{t.footer.legalSummary}</p>
+          <a class="link" href={termsHref}>{t.footer.legalLink} →</a>
         </div>
         <div class="footer-bottom">
           <span>© 2026 Jorge Luis Ramirez Lorenzo. {t.footer.rights}</span>

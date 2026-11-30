@@ -203,6 +203,11 @@ h2 { font-size: clamp(1.8rem, 4vw, 3rem); line-height: 1.1; margin-bottom: .75re
 .kv { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem; }
 .kv .item { padding: 1rem 1.25rem; border-radius: 14px; background: rgba(255,255,255,.02); border: 1px solid rgba(255,255,255,.05); }
 .kv strong { display: block; color: var(--gold); font-size: .85rem; text-transform: uppercase; letter-spacing: .05em; margin-bottom: .2rem; }
+.legal-doc { display: grid; gap: 1rem; max-width: 900px; }
+.legal-doc h2 { font-size: 1.3rem; margin-bottom: .6rem; color: var(--text); }
+.legal-doc p { color: var(--muted); line-height: 1.75; }
+.legal-doc a { color: var(--gold); }
+.legal-updated { color: var(--muted); font-size: .9rem; margin-top: .5rem; }
 .faq details { background: var(--bg-card); border: 1px solid var(--line); border-radius: 14px; padding: 1rem 1.2rem; }
 .faq details + details { margin-top: .8rem; }
 .faq summary { cursor: pointer; font-weight: 700; }
@@ -213,6 +218,9 @@ h2 { font-size: clamp(1.8rem, 4vw, 3rem); line-height: 1.1; margin-bottom: .75re
 .footer-grid ul { list-style: none; padding: 0; margin: 0; }
 .footer-grid li + li { margin-top: .45rem; }
 .footer-grid a:hover { color: var(--gold); }
+.footer-legal { margin-top: 1.5rem; padding: 1rem 1.25rem; border: 1px solid var(--line); border-radius: 12px; background: rgba(255,255,255,.02); }
+.footer-legal h4 { color: var(--text); margin-bottom: .5rem; font-size: 1rem; }
+.footer-legal p { color: var(--muted); font-size: .88rem; line-height: 1.6; max-width: 90ch; margin-bottom: .6rem; }
 .footer-bottom { display: flex; justify-content: space-between; gap: 1rem; padding-top: 1.5rem; border-top: 1px solid rgba(255,255,255,.05); font-size: .92rem; }
 @media (max-width: 1120px) {
   .store-products { grid-template-columns: repeat(2, 1fr); }
