@@ -46,7 +46,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 
           <div class="license-actions">
             <button class="btn btn-primary" type="submit">Download filled license</button>
-            <a class="btn btn-secondary" href="/assets/licencia-comercial-olympuswow.txt" download>Download original template</a>
+            <a class="btn btn-secondary" href="/assets/licencia-comercial-olympuswow-en.txt" download>Download original template (EN)</a>
           </div>
           <p id="license-status" class="muted" style="font-size:.9rem; margin:0;"></p>
         </form>
@@ -108,15 +108,15 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
     if (!form.reportValidity()) return;
     status.textContent = 'Generating license...';
     try {
-      const res = await fetch('/assets/licencia-comercial-olympuswow.txt', { cache: 'no-store' });
+      const res = await fetch('/assets/licencia-comercial-olympuswow-en.txt', { cache: 'no-store' });
       if (!res.ok) throw new Error('Could not load base license');
       const base = await res.text();
-      const marker = '22.2. ACEPTACIÓN DIGITAL / CONSTANCIA';
+      const marker = '22.2. DIGITAL ACCEPTANCE / ACKNOWLEDGEMENT';
       const idx = base.indexOf(marker);
       let out;
       if (idx !== -1) {
         const before = base.slice(0, idx);
-        const articleStart = before.lastIndexOf('----------------------------------------------------------------------\nARTÍCULO 22. CONTACTO Y ACEPTACIÓN');
+        const articleStart = before.lastIndexOf('----------------------------------------------------------------------\nARTICLE 22. CONTACT AND ACCEPTANCE');
         const cut = articleStart !== -1 ? articleStart : idx;
         out = base.slice(0, cut) + buildAcceptance() + '\n\n---------------------------------------------------------------------\nEND OF DOCUMENT\n---------------------------------------------------------------------\n';
       } else {

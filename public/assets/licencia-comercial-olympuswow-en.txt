@@ -1,0 +1,243 @@
+COMMERCIAL, USE, AND DIGITAL DISTRIBUTION LICENSE
+=================================================
+OLYMPUS WOW
+
+Document: LIC-OW-2026-11-30
+Version: 1.1
+Effective date: November 30, 2026
+Last updated: November 30, 2026
+
+Licensor/Owner: Jorge Luis Ramirez Lorenzo / Olympus WoW
+Email: jorgeluisramirezlorenzo@gmail.com
+WhatsApp: +53 5816 0709
+Website: https://olympuswow.github.io/
+
+IMPORTANT NOTICE
+This document is an informational/commercial contract template for the Olympus WoW project. It does not constitute individual legal advice and does not guarantee validity, enforceability, or suitability in every jurisdiction. Review and adaptation by a qualified legal professional is recommended before definitive commercial use.
+
+----------------------------------------------------------------------
+PREAMBLE
+----------------------------------------------------------------------
+
+A. The Licensor develops and commercializes digital products related to the private Olympus WoW project, focused on Cataclysm 4.3.4.
+B. The Buyer wishes to acquire one or more Digital Products under the terms of this License.
+C. The Parties acknowledge that digital delivery involves irrevocable access to files and therefore requires a clear framework for licensing, permitted use, restrictions, support, payments, and remedies.
+D. This document governs the commercial and licensing relationship between the Licensor and the Buyer, without prejudice to non-waivable rights granted to the Buyer by applicable law.
+
+----------------------------------------------------------------------
+ARTICLE 1. DEFINITIONS
+----------------------------------------------------------------------
+
+1.1. "Licensor" or "Owner": Jorge Luis Ramirez Lorenzo / Olympus WoW.
+1.2. "Buyer", "User", or "Licensee": any natural or legal person who purchases, receives, downloads, or uses a Digital Product.
+1.3. "Digital Product": any file, package, source code, repack, update, documentation, patch, download link, or digital material delivered by the Licensor.
+1.4. "Olympus Repack": the Cataclysm 4.3.4 repack digital package commercialized by Olympus WoW.
+1.5. "Olympus Source": the source code/development component commercialized by Olympus WoW.
+1.6. "Repack Updates": updates, fixes, or improvements to the Olympus Repack offered to eligible buyers.
+1.7. "Delivery": making the Digital Product available through a link, file, access, transfer, or digital means agreed through an Official Channel.
+1.8. "Official Channel": the official website, WhatsApp +53 5816 0709, email jorgeluisramirezlorenzo@gmail.com, or any other means expressly authorized by the Licensor.
+1.9. "Personal Use": private use by the Buyer, not intended for resale, redistribution, sublicensing, public hosting, commercialization, or making available to third parties.
+1.10. "Chargeback": a dispute, reversal, chargeback, or payment claim initiated before a bank, issuer, processor, or payment platform.
+1.11. "Applicable Law": the laws and regulations in force that apply to the relationship between the Parties, including mandatory consumer protection rules where applicable.
+
+----------------------------------------------------------------------
+ARTICLE 2. PURPOSE
+----------------------------------------------------------------------
+
+2.1. This License establishes the terms and conditions applicable to the purchase, delivery, access, use, restriction, limited support, payment, refund, liability, and termination related to Olympus WoW Digital Products.
+2.2. This License does not constitute a transfer of intellectual property ownership, except for the limited use license expressly described in Article 7.
+
+----------------------------------------------------------------------
+ARTICLE 3. ACCEPTANCE, CAPACITY, AND REPRESENTATIONS
+----------------------------------------------------------------------
+
+3.1. By browsing the website, contacting Official Channels, requesting information, paying, receiving, downloading, or using a Digital Product, the Buyer accepts this License.
+3.2. The Buyer represents that: (a) they have legal capacity to contract; (b) the information provided is true and complete; (c) they will use the Products in compliance with Applicable Law; and (d) they reviewed the Product features, requirements, and scope before purchasing.
+3.3. If the Buyer acts on behalf of a company or organization, they represent having sufficient authority to bind it.
+3.4. If the Buyer does not accept this License, they must not acquire, download, or use the Digital Products.
+
+----------------------------------------------------------------------
+ARTICLE 4. PROJECT NATURE AND THIRD-PARTY PROPERTY
+----------------------------------------------------------------------
+
+4.1. Olympus WoW is a private, educational, and development project. It is not affiliated with, associated with, authorized by, endorsed by, sponsored by, or connected to Blizzard Entertainment, Activision Blizzard, World of Warcraft, or their related entities.
+4.2. World of Warcraft, Warcraft, Blizzard, Cataclysm, names, logos, trademarks, art, code, assets, sounds, and related materials are the property of their respective owners.
+4.3. This License does not transfer rights, title, or licenses over third-party intellectual property. References are used for descriptive and informational purposes.
+4.4. The Buyer is responsible for obtaining and maintaining any client, license, right, permission, or third-party requirement required by law or by the corresponding rights holders for the intended use.
+
+----------------------------------------------------------------------
+ARTICLE 5. PRODUCTS, PRICES, AND SCOPE
+----------------------------------------------------------------------
+
+5.1. Current products and reference prices:
+     a) Olympus Repack: 30 USD (one-time payment).
+     b) Olympus Source: 200 USD (one-time payment).
+     c) Repack Updates: 10 USD (one-time payment), subject to eligibility.
+5.2. Prices, availability, scope, content, requirements, and promotions may change before purchase confirmation. The applicable price is the one communicated by the Licensor at the time the transaction is confirmed.
+5.3. Unless expressly stated in writing, prices do not include taxes, bank fees, conversion costs, platform fees, or third-party charges, which shall be borne by the Buyer where applicable.
+5.4. Repack Updates may only be purchased by Buyers who previously purchased the Olympus Repack. The Licensor may request reasonable verification before Delivery.
+
+----------------------------------------------------------------------
+ARTICLE 6. DELIVERY, VERIFICATION, AND SUPPORT
+----------------------------------------------------------------------
+
+6.1. Delivery is made through Official Channels after payment confirmation and, where applicable, after eligibility verification.
+6.2. The Buyer must provide correct and accessible details. The Licensor is not responsible for delays or failures caused by incorrect data, inaccessibility of the Buyer's channel, or third-party issues.
+6.3. A Digital Product shall be considered delivered when the Licensor has made the agreed access, file, link, or download means available.
+6.4. The Buyer is responsible for downloading, backing up, and safeguarding received files. Keeping backups and purchase receipts is recommended.
+6.5. Support, when offered, is limited and reasonable and does not guarantee resolution of every issue, especially where caused by Buyer modifications, incompatible environments, third parties, or improper use.
+
+----------------------------------------------------------------------
+ARTICLE 7. LICENSE GRANT
+----------------------------------------------------------------------
+
+7.1. Subject to full payment, applicable verification, and compliance with this License, the Licensor grants the Buyer a limited, personal, non-exclusive, non-transferable, non-sublicensable, and revocable license to use the Digital Product for private, non-commercial purposes.
+7.2. The license begins on the Delivery date and continues while the Buyer complies with this License.
+7.3. Ownership of the Digital Product, its code, documentation, methods, trademarks, design, or third-party rights is not transferred.
+7.4. Any commercial use, redistribution, third-party service, resale, public hosting, commercial package, or unauthorized exploitation requires prior, express, written authorization from the Licensor.
+
+----------------------------------------------------------------------
+ARTICLE 8. RESTRICTIONS AND ACCEPTABLE USE
+----------------------------------------------------------------------
+
+8.1. Without written authorization from the Licensor, the Buyer must not:
+     a) Copy, redistribute, publish, share, resell, rent, commercially lend, or sublicense the Digital Products.
+     b) Publish download links, mirrors, or public/private distribution repositories.
+     c) Circumvent purchase verification, access controls, or protection mechanisms.
+     d) Use the Products for illegal, fraudulent, malicious, defamatory purposes, or to harm third parties.
+     e) Present the Product as official, their own, affiliated with Blizzard/third parties, or with ownership that does not correspond.
+8.2. The Buyer must not use the Products to infringe intellectual property, privacy, security, or applicable regulations.
+8.3. Breach of this article authorizes immediate license termination under Article 15.
+
+----------------------------------------------------------------------
+ARTICLE 9. CONFIDENTIALITY AND FILE PROTECTION
+----------------------------------------------------------------------
+
+9.1. Source, Updates, download links, delivery methods, specially agreed prices in writing, and non-public materials shall be considered confidential information when they should reasonably be treated as such.
+9.2. The Buyer agrees not to disclose, publish, or expose such information to third parties without written authorization.
+9.3. This obligation does not apply to information that: (a) becomes public without the Buyer's fault; (b) must be disclosed by legal mandate, with reasonable prior notice to the Licensor when legally possible; or (c) is legitimately developed without use of confidential information.
+
+----------------------------------------------------------------------
+ARTICLE 10. PAYMENTS, TAXES, AND CHARGEBACKS
+----------------------------------------------------------------------
+
+10.1. Payments may be processed through third parties, including TocoPay, Transfermóvil, EnZona, banks, or card issuers. The Buyer accepts their terms and risks.
+10.2. The Licensor does not control fees, conversions, delays, rejections, holds, blocks, technical errors, or anti-fraud policies of external platforms.
+10.3. The Buyer agrees not to initiate fraudulent, abusive, or unjustified Chargebacks. Before initiating a formal dispute, the Buyer must contact the Licensor through an Official Channel to attempt a good-faith resolution.
+10.4. In case of a Chargeback or dispute, the Licensor may provide evidence of acceptance, verification, Delivery, communications, and use, to the extent permitted by Applicable Law.
+
+----------------------------------------------------------------------
+ARTICLE 11. REFUND POLICY AND REMEDIES
+----------------------------------------------------------------------
+
+11.1. Digital nature: because Digital Products are delivered electronically and may be copied or retained after Delivery, sales are considered final once Delivery has been made, except for the exceptions in this article or where required by Applicable Law.
+11.2. No refunds are due for: change of mind; lack of technical knowledge; subjective expectations; incompatibility with hardware/software not reviewed before purchase; Buyer modifications; improper use; file loss due to lack of backup; or failures attributable to third parties/payment platforms.
+11.3. Limited exceptions: the Licensor will evaluate a refund, replacement, re-delivery, or equivalent remedy when:
+      a) Imperatively required by Applicable Law; or
+      b) It is reasonably demonstrated that there was no Delivery after confirmed payment; or
+      c) The delivered Product is materially defective or does not substantially correspond to what was purchased, and the issue cannot be resolved through reasonable support, replacement, or re-delivery within a reasonable period.
+11.4. Notice period: the Buyer must report the issue through an Official Channel within 7 calendar days from Delivery, providing proof of purchase, reasonable identification of the transaction, and a clear description of the problem.
+11.5. The preferred remedy shall be, where feasible, correction, replacement, or re-delivery before a refund, unless mandatory law provides otherwise.
+
+----------------------------------------------------------------------
+ARTICLE 12. NO WARRANTIES
+----------------------------------------------------------------------
+
+12.1. TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE DIGITAL PRODUCTS AND WEBSITE ARE PROVIDED "AS IS" AND "AS AVAILABLE".
+12.2. The Licensor does not warrant uninterrupted operation, complete absence of errors, universal compatibility, absolute security, absence of vulnerabilities, permanence of features, or fitness for a particular purpose.
+12.3. Technical references, requirements, compatibilities, or functionalities are informational and may vary depending on the Buyer's environment.
+
+----------------------------------------------------------------------
+ARTICLE 13. LIMITATION OF LIABILITY
+----------------------------------------------------------------------
+
+13.1. TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE LICENSOR SHALL NOT BE LIABLE FOR INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, EXEMPLARY, OR PUNITIVE DAMAGES, NOR FOR LOSS OF DATA, LOST PROFITS, BUSINESS INTERRUPTION, LOSS OF REPUTATION, OR THIRD-PARTY CLAIMS ARISING FROM THE USE OR INABILITY TO USE THE PRODUCTS.
+13.2. Where Applicable Law does not allow certain liabilities to be excluded or limited, they shall be limited to the minimum permitted and, where applicable, to the amount actually paid by the Buyer for the specific Product giving rise to the claim.
+13.3. Nothing in this License excludes liabilities that cannot be legally excluded, including, where applicable, willful misconduct, fraud, gross negligence, or non-waivable consumer rights.
+
+----------------------------------------------------------------------
+ARTICLE 14. INDEMNITY
+----------------------------------------------------------------------
+
+14.1. The Buyer agrees to indemnify and hold the Licensor harmless from claims, damages, costs, and reasonable expenses (including reasonable legal fees) arising directly from: (a) breach of this License; (b) illegal or unauthorized use of the Products; (c) unauthorized redistribution; or (d) infringement of third-party rights caused by the Buyer's improper use.
+14.2. This indemnity does not apply to the extent the claim arises from willful misconduct, fraud, or direct breach by the Licensor not permitted by Applicable Law.
+
+----------------------------------------------------------------------
+ARTICLE 15. TERM AND TERMINATION
+----------------------------------------------------------------------
+
+15.1. This License enters into effect upon the Buyer's acceptance or upon Delivery of the Product, whichever occurs first.
+15.2. The Licensor may suspend or terminate the license, without right to refund except as required by Applicable Law, if the Buyer breaches this License, engages in unauthorized redistribution, fraud, abusive Chargeback, or unlawful use.
+15.3. Upon termination, the Buyer must cease use of the Product and delete unauthorized copies under their control, retaining only copies required by law.
+15.4. Clauses that by their nature should survive, including intellectual property, confidentiality, amounts owed, no warranties, limitation of liability, indemnity, and applicable law, shall remain in effect.
+
+----------------------------------------------------------------------
+ARTICLE 16. FORCE MAJEURE
+----------------------------------------------------------------------
+
+16.1. Neither Party shall be liable for non-performance or delays caused by events beyond their reasonable control, including internet failures, power outages, disasters, acts of authority, labor disputes, third-party failures, or payment platform failures.
+16.2. The affected Party shall act with reasonable diligence to mitigate the impact and resume performance when possible.
+
+----------------------------------------------------------------------
+ARTICLE 17. ASSIGNMENT
+----------------------------------------------------------------------
+
+17.1. The Buyer may not assign, transfer, or sublicense this License or its rights without prior written consent from the Licensor.
+17.2. The Licensor may assign this License in case of reorganization, succession, or project transfer, provided the Buyer's legal rights are respected.
+
+----------------------------------------------------------------------
+ARTICLE 18. NOTICES
+----------------------------------------------------------------------
+
+18.1. Legal or commercial notices related to this License shall be made through Official Channels.
+18.2. The Buyer is responsible for keeping their contact means active and accessible.
+
+----------------------------------------------------------------------
+ARTICLE 19. AMENDMENTS
+----------------------------------------------------------------------
+
+19.1. The Licensor may update this License for legal, technical, operational, or commercial reasons.
+19.2. The current version is the one published with its update date. Changes will not retroactively affect completed purchases, unless required by law or where the change is more favorable to the Buyer.
+
+----------------------------------------------------------------------
+ARTICLE 20. SEVERABILITY, WAIVER, AND ENTIRE AGREEMENT
+----------------------------------------------------------------------
+
+20.1. If any provision is deemed invalid, illegal, or unenforceable, the remaining provisions shall remain in full force, and the affected provision shall be interpreted to the extent permitted to approximate the original intent.
+20.2. Failure to exercise a right does not constitute a waiver of it.
+20.3. This License, together with the terms published on the website and the applicable purchase confirmation, constitutes the entire agreement between the Parties regarding its subject matter.
+
+----------------------------------------------------------------------
+ARTICLE 21. APPLICABLE LAW, DISPUTES, AND CONSUMER RIGHTS
+----------------------------------------------------------------------
+
+21.1. This License shall be interpreted in accordance with the corresponding Applicable Law, without prejudice to mandatory consumer protection rules that may apply to the Buyer.
+21.2. Before initiating formal actions, the Parties shall attempt to resolve the dispute in good faith through direct contact via Official Channels for a reasonable period of 15 calendar days.
+21.3. If no resolution is reached, the dispute shall be submitted to the competent forums or mechanisms under Applicable Law.
+
+----------------------------------------------------------------------
+ARTICLE 22. CONTACT AND ACCEPTANCE
+----------------------------------------------------------------------
+
+22.1. For legal, commercial, purchase verification, or delivery support inquiries:
+      Owner: Jorge Luis Ramirez Lorenzo / Olympus WoW
+      Email: jorgeluisramirezlorenzo@gmail.com
+      WhatsApp: +53 5816 0709
+      Website: https://olympuswow.github.io/
+
+22.2. DIGITAL ACCEPTANCE / ACKNOWLEDGEMENT
+      By purchasing, downloading, receiving, or using an Olympus WoW Digital Product, the Buyer declares:
+
+      [ ] I have read and understood the Commercial, Use, and Digital Distribution License.
+      [ ] I accept the terms, restrictions, refund policy, limitation of liability, and delivery conditions.
+      [ ] I confirm I am eligible for the purchase, including prior verification when purchasing Repack Updates.
+
+      Full name / Company: ____________________________________________
+      Email / Identifier: _____________________________________________
+      Date: ___________________________________________________________
+      Purchased product: ______________________________________________
+      Signature / Digital acceptance: __________________________________
+
+----------------------------------------------------------------------
+END OF DOCUMENT
+----------------------------------------------------------------------
