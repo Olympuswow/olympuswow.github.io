@@ -1,0 +1,142 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+<BaseLayout locale="es" title="Licencia comercial" description="Completa y descarga la licencia comercial de Olympus WoW con tus datos.">
+  <section class="page-hero">
+    <div class="container">
+      <span class="eyebrow">Licencia</span>
+      <h1>Aceptación y descarga de licencia</h1>
+      <p class="lead">Completa tus datos, marca las declaraciones de aceptación y descarga una copia de la licencia con la constancia rellenada. La descarga se genera en tu navegador; no se envía automáticamente a Olympus WoW.</p>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0;">
+    <div class="container license-layout">
+      <article class="card license-form-card">
+        <h2 style="margin-bottom:1rem;">Datos del comprador</h2>
+        <form id="license-form" class="license-form">
+          <label>Nombre / Razón social
+            <input class="license-input" name="name" required maxlength="120" autocomplete="name" placeholder="Tu nombre o empresa" />
+          </label>
+          <label>Correo / Identificador
+            <input class="license-input" name="contact" required maxlength="120" placeholder="correo@ejemplo.com o identificador" />
+          </label>
+          <label>Fecha
+            <input class="license-input" name="date" type="date" required />
+          </label>
+          <label>Producto adquirido
+            <select class="license-input" name="product" required>
+              <option value="">Selecciona un producto</option>
+              <option>Olympus Repack (30 USD)</option>
+              <option>Olympus Source (200 USD)</option>
+              <option>Updates del Repack (10 USD)</option>
+              <option>Otro / acuerdo personalizado</option>
+            </select>
+          </label>
+          <label>Firma / Aceptación digital
+            <input class="license-input" name="signature" required maxlength="120" placeholder="Escribe tu nombre como firma" />
+          </label>
+
+          <fieldset class="license-checks">
+            <legend>Declaraciones</legend>
+            <label class="license-check"><input type="checkbox" name="c1" required /> <span>He leído y comprendido la Licencia Comercial, de Uso y Distribución Digital.</span></label>
+            <label class="license-check"><input type="checkbox" name="c2" required /> <span>Acepto los términos, restricciones, política de reembolsos, limitación de responsabilidad y condiciones de entrega.</span></label>
+            <label class="license-check"><input type="checkbox" name="c3" required /> <span>Confirmo que soy elegible para la compra, incluyendo la verificación previa cuando se trate de Updates del Repack.</span></label>
+          </fieldset>
+
+          <div class="license-actions">
+            <button class="btn btn-primary" type="submit">Descargar licencia rellenada</button>
+            <a class="btn btn-secondary" href="/assets/licencia-comercial-olympuswow.txt" download>Descargar plantilla original</a>
+          </div>
+          <p id="license-status" class="muted" style="font-size:.9rem; margin:0;"></p>
+        </form>
+      </article>
+
+      <article class="card">
+        <h2 style="margin-bottom:1rem;">Vista previa de la constancia</h2>
+        <pre id="license-preview" class="license-preview"></pre>
+        <p class="legal-updated"><strong>Aviso:</strong> Esta descarga es una constancia informativa generada por el usuario. No sustituye asesoría legal ni constituye por sí sola prueba absoluta ante toda jurisdicción. Para validez comercial, coordina la aceptación con Olympus WoW por canal oficial.</p>
+      </article>
+    </div>
+  </section>
+</BaseLayout>
+
+<script>
+  const form = document.getElementById('license-form');
+  const preview = document.getElementById('license-preview');
+  const status = document.getElementById('license-status');
+  const dateInput = form?.querySelector('input[name="date"]');
+  if (dateInput && !dateInput.value) dateInput.value = new Date().toISOString().slice(0, 10);
+
+  function val(name) {
+    const el = form.elements.namedItem(name);
+    if (!el) return '';
+    if (el.type === 'checkbox') return el.checked ? '[X]' : '[ ]';
+    return String(el.value || '').trim();
+  }
+
+  function buildAcceptance() {
+    return [
+      '---------------------------------------------------------------------',
+      'ARTÍCULO 22.2. ACEPTACIÓN DIGITAL / CONSTANCIA (RELLENADO POR USUARIO)',
+      '---------------------------------------------------------------------',
+      '',
+      'Al adquirir, descargar, recibir o utilizar un Producto Digital de Olympus WoW, el Comprador declara:',
+      '',
+      `${val('c1')} He leído y comprendido la Licencia Comercial, de Uso y Distribución Digital.`,
+      `${val('c2')} Acepto los términos, restricciones, política de reembolsos, limitación de responsabilidad y condiciones de entrega.`,
+      `${val('c3')} Confirmo que soy elegible para la compra, incluyendo la verificación previa cuando se trate de Updates del Repack.`,
+      '',
+      `Nombre / Razón social: ${val('name') || '__________________________________________'}`,
+      `Correo / Identificador: ${val('contact') || '_________________________________________'}`,
+      `Fecha: ${val('date') || '__________________________________________________________'}`,
+      `Producto adquirido: ${val('product') || '_____________________________________________'}`,
+      `Firma / Aceptación digital: ${val('signature') || '_____________________________________'}`,
+      '',
+      `Generado en navegador: ${new Date().toISOString()}`,
+      'Nota: Esta constancia fue generada por el usuario en el sitio web y debe coordinarse con Olympus WoW por canal oficial para completar el proceso comercial.',
+    ].join('\n');
+  }
+
+  function updatePreview() {
+    preview.textContent = buildAcceptance();
+  }
+
+  form?.addEventListener('input', updatePreview);
+  form?.addEventListener('change', updatePreview);
+  updatePreview();
+
+  form?.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    if (!form.reportValidity()) return;
+    status.textContent = 'Generando licencia...';
+    try {
+      const res = await fetch('/assets/licencia-comercial-olympuswow.txt', { cache: 'no-store' });
+      if (!res.ok) throw new Error('No se pudo cargar la licencia base');
+      const base = await res.text();
+      const marker = '22.2. ACEPTACIÓN DIGITAL / CONSTANCIA';
+      const idx = base.indexOf(marker);
+      let out;
+      if (idx !== -1) {
+        const before = base.slice(0, idx);
+        const articleStart = before.lastIndexOf('----------------------------------------------------------------------\nARTÍCULO 22. CONTACTO Y ACEPTACIÓN');
+        const cut = articleStart !== -1 ? articleStart : idx;
+        out = base.slice(0, cut) + buildAcceptance() + '\n\n---------------------------------------------------------------------\nFIN DEL DOCUMENTO\n---------------------------------------------------------------------\n';
+      } else {
+        out = base + '\n\n' + buildAcceptance() + '\n';
+      }
+      const blob = new Blob([out], { type: 'text/plain;charset=utf-8' });
+      const a = document.createElement('a');
+      const safeName = (val('name') || 'comprador').toLowerCase().replace(/[^a-z0-9]+/gi, '-').replace(/^-+|-+$/g, '').slice(0, 40) || 'comprador';
+      a.href = URL.createObjectURL(blob);
+      a.download = `licencia-olympuswow-${safeName}.txt`;
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      URL.revokeObjectURL(a.href);
+      status.textContent = 'Licencia descargada. Conserva una copia y coordina la confirmación por WhatsApp o correo.';
+    } catch (err) {
+      status.textContent = 'No se pudo generar la descarga. Usa la plantilla original o intenta de nuevo.';
+    }
+  });
+</script>

@@ -207,6 +207,7 @@ const esToEn: Record<string, string> = {
   '/cambios': '/en/changelog',
   '/contacto': '/en/contact',
   '/terminos': '/en/terms',
+  '/licencia': '/en/license',
   '/noticias': '/en/news',
 };
 const enToEs = Object.fromEntries(Object.entries(esToEn).map(([es, en]) => [en, es]));
