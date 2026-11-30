@@ -10,6 +10,33 @@ export type NewsItem = {
 
 export const news: NewsItem[] = [
   {
+    slug: 'battletags-olympus',
+    date: '2026-11-30',
+    image: '/assets/news/battletags.svg',
+    tag: { es: 'Sistema', en: 'System' },
+    title: { es: 'Nuevo sistema de BattleTags en Olympus', en: 'New BattleTags system in Olympus' },
+    excerpt: {
+      es: 'Llega una identidad de jugador a nivel de cuenta para encontrar amigos, formar equipos y simplificar el soporte.',
+      en: 'An account-level player identity arrives to find friends, build groups, and simplify support.',
+    },
+    body: {
+      es: [
+        'Hoy incorporamos el sistema de BattleTags de Olympus, una forma sencilla de identificar a cada jugador dentro de la comunidad y encontrarlo más fácilmente en el servidor.',
+        'Cada cuenta podrá tener un BattleTag propio, visible en el perfil, el chat y la información de personaje. Así, otros jugadores podrán buscarlo, agregarlo como amigo o coordinar partidas sin depender del nombre de un personaje específico.',
+        'El sistema está pensado para Cataclysm 4.3.4 y funciona de forma independiente del BattleTag oficial de Blizzard: es una herramienta interna de Olympus para mejorar la interacción social, los equipos PvP/PvE y la atención al jugador.',
+        'También servirá de base para futuras funciones de amistad, mensajería y eventos, manteniendo una identidad consistente entre todos los personajes de una misma cuenta.',
+        'Iremos publicando novedades sobre su activación y las opciones disponibles en la sección de Sistemas.',
+      ],
+      en: [
+        'Today we introduce the Olympus BattleTags system, a simple way to identify each player in the community and find them more easily in-game.',
+        'Each account will be able to have its own BattleTag, visible in the profile, chat, and character information. Other players will be able to search for it, add it as a friend, or coordinate groups without relying on a specific character name.',
+        'The system is designed for Cataclysm 4.3.4 and works independently from Blizzard’s official BattleTag: it is an internal Olympus tool to improve social interaction, PvP/PvE groups, and player support.',
+        'It will also serve as the foundation for future friend, messaging, and event features, keeping a consistent identity across all characters on the same account.',
+        'We will keep sharing updates about its rollout and available options in the Systems section.',
+      ],
+    },
+  },
+  {
     slug: 'repack-mists-of-pandaria-proximamente',
     date: '2026-11-29',
     image: '/assets/news/mop.svg',
