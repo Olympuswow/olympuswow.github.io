@@ -1,65 +1,243 @@
-LICENCIA COMERCIAL Y DE DISTRIBUCIÓN - OLYMPUS WOW
-================================================
+LICENCIA COMERCIAL, DE USO Y DISTRIBUCIÓN DIGITAL
+=================================================
+OLYMPUS WOW
 
-Versión: 2026-11-30
-Titular: Jorge Luis Ramirez Lorenzo / Olympus WoW
-Contacto: jorgeluisramirezlorenzo@gmail.com | WhatsApp +53 5816 0709
-Sitio: https://olympuswow.github.io/
+Documento: LIC-OW-2026-11-30
+Versión: 1.1
+Fecha de vigencia: 30 de noviembre de 2026
+Última actualización: 30 de noviembre de 2026
+
+Titular/Licenciante: Jorge Luis Ramirez Lorenzo / Olympus WoW
+Correo: jorgeluisramirezlorenzo@gmail.com
+WhatsApp: +53 5816 0709
+Sitio web: https://olympuswow.github.io/
 
 AVISO IMPORTANTE
-Este documento es una plantilla informativa/comercial del proyecto. No constituye asesoría legal individual. Para máxima validez y exigibilidad, debe ser revisado y adaptado por un profesional legal competente en la jurisdicción aplicable.
+Este documento es una plantilla contractual/comercial de carácter informativo para el proyecto Olympus WoW. No constituye asesoría legal individual ni garantiza su validez, exigibilidad o adecuación en toda jurisdicción. Se recomienda su revisión y adaptación por un profesional legal competente antes de su uso comercial definitivo.
 
-1. OBJETO Y ACEPTACIÓN
-1.1. Esta licencia regula la compra, entrega, acceso y uso de productos digitales comercializados por Olympus WoW: Olympus Repack, Olympus Source y Updates del Repack.
-1.2. Al solicitar, pagar, descargar, recibir o usar los productos, el comprador declara haber leído, comprendido y aceptado esta licencia y los términos publicados en el sitio web.
-1.3. Si el comprador no acepta estos términos, no debe comprar ni usar los productos.
+----------------------------------------------------------------------
+PREÁMBULO
+----------------------------------------------------------------------
 
-2. NATURALEZA DEL PROYECTO Y PROPIEDAD DE TERCEROS
-2.1. Olympus WoW es un proyecto privado, educativo y de desarrollo centrado en Cataclysm 4.3.4.
-2.2. Olympus WoW no está afiliado, avalado, patrocinado, autorizado ni conectado con Blizzard Entertainment, Activision Blizzard ni World of Warcraft.
-2.3. World of Warcraft, Warcraft, Blizzard, nombres, logos, marcas, arte, software y activos relacionados pertenecen a sus respectivos titulares. Esta licencia no transfiere derechos sobre propiedad intelectual de terceros.
-2.4. El comprador es responsable de contar con cualquier cliente, licencia, permiso o derecho de terceros requerido por la ley o por los titulares para el uso que realice.
+A. El Licenciante desarrolla y comercializa productos digitales relacionados con el proyecto privado Olympus WoW, orientado a Cataclysm 4.3.4.
+B. El Comprador desea adquirir uno o más Productos Digitales bajo los términos de esta Licencia.
+C. Las Partes reconocen que la entrega digital implica acceso irrevocable a archivos y que, por tanto, se requiere un marco claro de licencia, uso permitido, restricciones, soporte, pagos y remedios.
+D. Este documento regula la relación comercial y de licencia entre el Licenciante y el Comprador, sin perjuicio de los derechos irrenunciables que la legislación aplicable otorgue al Comprador.
 
-3. PRODUCTOS, ENTREGA Y VERIFICACIÓN
-3.1. Productos actuales y precios de referencia: Olympus Repack (30 USD), Olympus Source (200 USD), Updates del Repack (10 USD). El precio/alcance aplicable es el confirmado al momento de la compra.
-3.2. La entrega es digital y se coordina por canales oficiales. Se considera entregado el producto cuando se proporciona acceso, enlace, archivo o medio de descarga al canal acordado.
-3.3. Updates del Repack: solo para compradores que hayan adquirido previamente el Olympus Repack. Olympus WoW puede solicitar prueba razonable de compra antes de entregar acceso.
-3.4. El comprador debe proporcionar datos correctos y mantener un entorno adecuado para recibir, respaldar y usar los archivos.
+----------------------------------------------------------------------
+ARTÍCULO 1. DEFINICIONES
+----------------------------------------------------------------------
 
-4. LICENCIA CONCEDIDA
-4.1. Sujeta al pago confirmado y al cumplimiento de esta licencia, Olympus WoW otorga al comprador una licencia limitada, personal, no exclusiva, no transferible y revocable para uso privado y no comercial de los archivos entregados.
-4.2. No se transfiere la titularidad del código, documentación, diseño, marcas ni activos de terceros.
-4.3. Salvo autorización escrita, el comprador NO puede: redistribuir, revender, sublicenciar, alquilar, prestar comercialmente, publicar, compartir públicamente, alojar para descarga, incluir en paquetes comerciales, ni presentar los productos como propios/oficiales.
-4.4. El Source se entrega para desarrollo propio. Cualquier distribución, cesión a terceros, oferta como servicio o uso comercial derivado requiere autorización escrita previa.
+1.1. "Licenciante" o "Titular": Jorge Luis Ramirez Lorenzo / Olympus WoW.
+1.2. "Comprador", "Usuario" o "Licenciatario": persona natural o jurídica que adquiere, recibe, descarga o utiliza un Producto Digital.
+1.3. "Producto Digital": cualquier archivo, paquete, código fuente, repack, actualización, documentación, parche, enlace de descarga o material digital entregado por el Licenciante.
+1.4. "Olympus Repack": paquete digital del repack Cataclysm 4.3.4 comercializado por Olympus WoW.
+1.5. "Olympus Source": código fuente/componente de desarrollo comercializado por Olympus WoW.
+1.6. "Updates del Repack": actualizaciones, correcciones o mejoras del Olympus Repack ofrecidas a compradores elegibles.
+1.7. "Entrega": puesta a disposición del Producto Digital mediante enlace, archivo, acceso, transferencia o medio digital acordado por canal oficial.
+1.8. "Canal Oficial": sitio web oficial, WhatsApp +53 5816 0709, correo jorgeluisramirezlorenzo@gmail.com u otro medio expresamente autorizado por el Licenciante.
+1.9. "Uso Personal": uso privado del Comprador, no destinado a reventa, redistribución, sublicencia, alojamiento público, comercialización o puesta a disposición de terceros.
+1.10. "Contracargo": disputa, reversión, chargeback o reclamación de pago iniciada ante un banco, emisor, procesador o plataforma de pago.
+1.11. "Ley Aplicable": normativa vigente que corresponda según la relación entre las Partes, incluyendo normas imperativas de protección al consumidor cuando resulten aplicables.
 
-5. PAGOS, CONTRACARGOS Y REEMBOLSOS
-5.1. Los pagos pueden realizarse mediante terceros (TocoPay, Transfermóvil, EnZona, tarjetas u otros). El comprador acepta sus condiciones, comisiones, conversiones y riesgos. Olympus WoW no controla dichos servicios.
-5.2. Ventas finales con excepciones limitadas: dada la naturaleza digital e irrevocable de la entrega, las ventas son finales una vez entregado el acceso.
-5.3. No se ofrecen reembolsos por: cambio de opinión, expectativas subjetivas, falta de conocimiento técnico, incompatibilidad con entornos no verificados antes de la compra, uso indebido, modificaciones del comprador o fallos de terceros.
-5.4. Excepciones: se evaluará reembolso, reemplazo o remedio equivalente solo cuando lo exija la ley aplicable, o cuando se acredite razonablemente que (a) no hubo entrega tras pago confirmado; o (b) el producto entregado es materialmente defectuoso o no corresponde sustancialmente a lo adquirido y no puede resolverse mediante soporte razonable, reemplazo o nueva entrega en plazo prudencial.
-5.5. El comprador debe reportar incidencias por canales oficiales dentro de 7 días naturales desde la entrega, con prueba de compra y descripción clara. Antes de iniciar contracargo/disputa, debe intentar resolución directa con Olympus WoW.
-5.6. Contracargos fraudulentos/abusivos o posteriores a la entrega pueden implicar suspensión de soporte, revocación de licencia y conservación de evidencia de entrega/verificación, sin perjuicio de derechos legales.
+----------------------------------------------------------------------
+ARTÍCULO 2. OBJETO
+----------------------------------------------------------------------
 
-6. USO ACEPTABLE Y CUMPLIMIENTO
-6.1. El comprador debe cumplir la legislación aplicable y no usar los productos para fraude, malware, acceso no autorizado, daño a terceros, infracción de propiedad intelectual o actividades ilícitas.
-6.2. El comprador es responsable de revisar requisitos técnicos, realizar copias de seguridad y proteger sus archivos/credenciales.
+2.1. La presente Licencia tiene por objeto establecer los términos y condiciones aplicables a la compra, entrega, acceso, uso, restricción, soporte limitado, pago, reembolso, responsabilidad y terminación relacionados con los Productos Digitales de Olympus WoW.
+2.2. Esta Licencia no constituye venta de propiedad intelectual, salvo la concesión limitada de uso expresamente descrita en el Artículo 7.
 
-7. SIN GARANTÍAS
-7.1. LOS PRODUCTOS SE ENTREGAN "TAL CUAL" Y "SEGÚN DISPONIBILIDAD".
-7.2. EN LA MEDIDA MÁXIMA PERMITIDA POR LA LEY, NO SE OTORGAN GARANTÍAS EXPRESAS O IMPLÍCITAS, INCLUYENDO COMERCIABILIDAD, IDONEIDAD PARA UN PROPÓSITO PARTICULAR, DISPONIBILIDAD, COMPATIBILIDAD, SEGURIDAD O AUSENCIA DE ERRORES.
+----------------------------------------------------------------------
+ARTÍCULO 3. ACEPTACIÓN, CAPACIDAD Y DECLARACIONES
+----------------------------------------------------------------------
 
-8. LIMITACIÓN DE RESPONSABILIDAD
-8.1. EN LA MEDIDA MÁXIMA PERMITIDA POR LA LEY, OLYMPUS WOW Y SU TITULAR NO SERÁN RESPONSABLES POR DAÑOS INDIRECTOS, INCIDENTALES, ESPECIALES, CONSECUENCIALES, PUNITIVOS, PÉRDIDA DE DATOS, LUCRO CESANTE, INTERRUPCIÓN DE ACTIVIDAD O RECLAMACIONES DE TERCEROS DERIVADAS DEL USO O IMPOSIBILIDAD DE USO.
-8.2. CUANDO LA LEY NO PERMITA EXCLUIR/LIMITAR CIERTA RESPONSABILIDAD, ESTA SE LIMITARÁ AL MÍNIMO PERMITIDO Y, EN SU CASO, AL IMPORTE EFECTIVAMENTE PAGADO POR EL PRODUCTO ESPECÍFICO QUE ORIGINÓ LA RECLAMACIÓN.
-8.3. Nada de esta licencia excluye responsabilidades que no puedan excluirse legalmente.
+3.1. Al navegar el sitio, contactar por Canales Oficiales, solicitar información, pagar, recibir, descargar o usar un Producto Digital, el Comprador acepta esta Licencia.
+3.2. El Comprador declara que: (a) tiene capacidad legal para contratar; (b) la información proporcionada es veraz y completa; (c) utilizará los Productos conforme a la Ley Aplicable; y (d) revisó las características, requisitos y alcance del Producto antes de comprar.
+3.3. Si el Comprador actúa en nombre de una empresa u organización, declara contar con autorización suficiente para vincularla.
+3.4. Si no acepta esta Licencia, no debe adquirir, descargar ni utilizar los Productos Digitales.
 
-9. TERMINACIÓN
-9.1. Esta licencia se revoca automáticamente ante incumplimiento material. Tras la revocación, el comprador debe cesar el uso y eliminar copias no autorizadas, sin derecho a reembolso salvo lo exigido por ley.
+----------------------------------------------------------------------
+ARTÍCULO 4. NATURALEZA DEL PROYECTO Y PROPIEDAD DE TERCEROS
+----------------------------------------------------------------------
 
-10. CAMBIOS Y LEY APLICABLE
-10.1. Olympus WoW puede actualizar esta licencia por motivos legales, técnicos o comerciales. La versión vigente será la publicada con fecha de actualización. Los cambios no afectarán retroactivamente compras completadas salvo exigencia legal o beneficio para el comprador.
-10.2. La interpretación se regirá por la legislación aplicable correspondiente, sin perjuicio de normas imperativas de protección al consumidor.
-10.3. Antes de acciones formales, las partes intentarán una resolución de buena fe por canales oficiales.
+4.1. Olympus WoW es un proyecto privado, educativo y de desarrollo. No está afiliado, asociado, autorizado, avalado, patrocinado ni conectado con Blizzard Entertainment, Activision Blizzard, World of Warcraft ni sus entidades vinculadas.
+4.2. World of Warcraft, Warcraft, Blizzard, Cataclysm, nombres, logos, marcas, arte, código, activos, sonidos y demás materiales relacionados son propiedad de sus respectivos titulares.
+4.3. Esta Licencia no transfiere derechos, titularidad ni licencias sobre propiedad intelectual de terceros. Las referencias se usan con fines descriptivos e informativos.
+4.4. El Comprador es responsable de obtener y mantener cualquier cliente, licencia, derecho, permiso o requisito de terceros exigido por la ley o por los titulares correspondientes para el uso que pretenda realizar.
 
-11. CONTACTO
-jorgeluisramirezlorenzo@gmail.com | WhatsApp +53 5816 0709 | https://olympuswow.github.io/
+----------------------------------------------------------------------
+ARTÍCULO 5. PRODUCTOS, PRECIOS Y ALCANCE
+----------------------------------------------------------------------
+
+5.1. Productos y precios de referencia vigentes:
+     a) Olympus Repack: 30 USD (pago único).
+     b) Olympus Source: 200 USD (pago único).
+     c) Updates del Repack: 10 USD (pago único), sujeto a elegibilidad.
+5.2. Los precios, disponibilidad, alcance, contenido, requisitos y promociones pueden modificarse antes de la confirmación de compra. El precio aplicable será el informado por el Licenciante al momento de confirmar la operación.
+5.3. Salvo indicación expresa escrita, los precios no incluyen impuestos, comisiones bancarias, costos de conversión, tarifas de plataforma o cargos de terceros, que serán asumidos por el Comprador cuando corresponda.
+5.4. Los Updates del Repack solo pueden adquirirse por Compradores que hayan adquirido previamente el Olympus Repack. El Licenciante podrá solicitar verificación razonable antes de la Entrega.
+
+----------------------------------------------------------------------
+ARTÍCULO 6. ENTREGA, VERIFICACIÓN Y SOPORTE
+----------------------------------------------------------------------
+
+6.1. La Entrega se realiza por Canales Oficiales tras la confirmación del pago y, cuando corresponda, tras la verificación de elegibilidad.
+6.2. El Comprador debe proporcionar datos correctos y accesibles. El Licenciante no responde por retrasos o fallos derivados de datos incorrectos, inaccesibilidad del canal del Comprador o problemas de terceros.
+6.3. Se considerará entregado el Producto Digital cuando el Licenciante haya puesto a disposición el acceso, archivo, enlace o medio de descarga acordado.
+6.4. El Comprador es responsable de descargar, respaldar y resguardar los archivos recibidos. Se recomienda conservar copias de seguridad y comprobantes de compra.
+6.5. El soporte, cuando se ofrezca, es limitado, razonable y no garantiza resolución de toda incidencia, especialmente cuando derive de modificaciones del Comprador, entornos incompatibles, terceros o uso indebido.
+
+----------------------------------------------------------------------
+ARTÍCULO 7. CONCESIÓN DE LICENCIA
+----------------------------------------------------------------------
+
+7.1. Sujeto al pago completo, a la verificación aplicable y al cumplimiento de esta Licencia, el Licenciante concede al Comprador una licencia limitada, personal, no exclusiva, no transferible, no sublicenciable y revocable para usar el Producto Digital con fines privados y no comerciales.
+7.2. La licencia inicia en la fecha de Entrega y continúa mientras el Comprador cumpla esta Licencia.
+7.3. No se transfiere la propiedad del Producto Digital, su código, documentación, métodos, marcas, diseño, ni derechos de terceros.
+7.4. Cualquier uso comercial, redistribución, servicio a terceros, reventa, hospedaje público, paquete comercial o explotación no autorizada requiere autorización previa, expresa y escrita del Licenciante.
+
+----------------------------------------------------------------------
+ARTÍCULO 8. RESTRICCIONES Y USO ACEPTABLE
+----------------------------------------------------------------------
+
+8.1. Queda prohibido, sin autorización escrita del Licenciante:
+     a) Copiar, redistribuir, publicar, compartir, revender, alquilar, prestar comercialmente o sublicenciar los Productos Digitales.
+     b) Publicar enlaces de descarga, mirrors, repositorios públicos o privados de distribución.
+     c) Eludir verificaciones de compra, controles de acceso o mecanismos de protección.
+     d) Usar los Productos para fines ilegales, fraudulentos, maliciosos, difamatorios, o que causen daño a terceros.
+     e) Presentar el Producto como oficial, propio, afiliado a Blizzard/terceros, o con titularidad que no corresponda.
+8.2. El Comprador no debe usar los Productos para infringir derechos de propiedad intelectual, privacidad, seguridad o normativa aplicable.
+8.3. El incumplimiento de este artículo autoriza la terminación inmediata de la licencia conforme al Artículo 15.
+
+----------------------------------------------------------------------
+ARTÍCULO 9. CONFIDENCIALIDAD Y PROTECCIÓN DE ARCHIVOS
+----------------------------------------------------------------------
+
+9.1. El Source, Updates, enlaces de descarga, métodos de entrega, precios especiales acordados por escrito y materiales no públicos se considerarán información confidencial cuando razonablemente deban tratarse como tal.
+9.2. El Comprador se obliga a no divulgar, publicar ni exponer dicha información a terceros sin autorización escrita.
+9.3. Esta obligación no aplica a información que: (a) sea pública sin culpa del Comprador; (b) deba divulgarse por mandato legal, previo aviso razonable al Licenciante cuando sea legalmente posible; o (c) sea desarrollada legítimamente sin uso de información confidencial.
+
+----------------------------------------------------------------------
+ARTÍCULO 10. PAGOS, IMPUESTOS Y CONTRACARGOS
+----------------------------------------------------------------------
+
+10.1. Los pagos pueden procesarse mediante terceros, incluidos TocoPay, Transfermóvil, EnZona, bancos o emisores de tarjetas. El Comprador acepta los términos y riesgos de esos terceros.
+10.2. El Licenciante no controla comisiones, conversiones, demoras, rechazos, retenciones, bloqueos, errores técnicos o políticas antifraude de plataformas externas.
+10.3. El Comprador se compromete a no iniciar Contracargos fraudulentos, abusivos o injustificados. Antes de iniciar una disputa formal, deberá contactar al Licenciante por Canal Oficial para intentar una resolución de buena fe.
+10.4. En caso de Contracargo o disputa, el Licenciante podrá aportar evidencia de aceptación, verificación, Entrega, comunicaciones y uso, en la medida permitida por la Ley Aplicable.
+
+----------------------------------------------------------------------
+ARTÍCULO 11. POLÍTICA DE REEMBOLSOS Y REMEDIOS
+----------------------------------------------------------------------
+
+11.1. Naturaleza digital: debido a que los Productos Digitales son entregados electrónicamente y pueden copiarse o conservarse tras la Entrega, las ventas se consideran finales una vez efectuada la Entrega, salvo las excepciones de este artículo o lo exigido por la Ley Aplicable.
+11.2. No corresponden reembolsos por: cambio de opinión; falta de conocimiento técnico; expectativas subjetivas; incompatibilidad con hardware/software no verificado antes de comprar; modificaciones del Comprador; uso indebido; pérdida de archivos por falta de respaldo; o fallos atribuibles a terceros/plataformas de pago.
+11.3. Excepciones limitadas: el Licenciante evaluará un reembolso, reemplazo, nueva Entrega o remedio equivalente cuando:
+      a) Lo exija imperativamente la Ley Aplicable; o
+      b) Se acredite razonablemente que no hubo Entrega tras pago confirmado; o
+      c) El Producto entregado sea materialmente defectuoso o no corresponda sustancialmente a lo adquirido, y el problema no pueda resolverse mediante soporte razonable, reemplazo o nueva Entrega dentro de un plazo prudencial.
+11.4. Plazo de notificación: el Comprador debe reportar la incidencia por Canal Oficial dentro de 7 días naturales desde la Entrega, aportando comprobante de compra, identificación razonable de la operación y descripción clara del problema.
+11.5. El remedio preferente será, cuando sea viable, la corrección, reemplazo o nueva Entrega antes del reembolso, salvo disposición legal imperativa en contrario.
+
+----------------------------------------------------------------------
+ARTÍCULO 12. AUSENCIA DE GARANTÍAS
+----------------------------------------------------------------------
+
+12.1. EN LA MÁXIMA MEDIDA PERMITIDA POR LA LEY APLICABLE, LOS PRODUCTOS DIGITALES Y EL SITIO SE PROPORCIONAN "TAL CUAL" Y "SEGÚN DISPONIBILIDAD".
+12.2. El Licenciante no garantiza funcionamiento ininterrumpido, ausencia total de errores, compatibilidad universal, seguridad absoluta, ausencia de vulnerabilidades, permanencia de funciones, ni idoneidad para un propósito particular.
+12.3. Las referencias técnicas, requisitos, compatibilidades o funcionalidades son informativas y pueden variar según el entorno del Comprador.
+
+----------------------------------------------------------------------
+ARTÍCULO 13. LIMITACIÓN DE RESPONSABILIDAD
+----------------------------------------------------------------------
+
+13.1. EN LA MÁXIMA MEDIDA PERMITIDA POR LA LEY APLICABLE, EL LICENCIANTE NO SERÁ RESPONSABLE POR DAÑOS INDIRECTOS, INCIDENTALES, ESPECIALES, CONSECUENCIALES, EJEMPLARES O PUNITIVOS, NI POR PÉRDIDA DE DATOS, LUCRO CESANTE, INTERRUPCIÓN DE ACTIVIDAD, PÉRDIDA DE REPUTACIÓN, O RECLAMACIONES DE TERCEROS DERIVADAS DEL USO O IMPOSIBILIDAD DE USO DE LOS PRODUCTOS.
+13.2. Cuando la Ley Aplicable no permita excluir o limitar ciertas responsabilidades, estas se limitarán al mínimo permitido y, en su caso, al monto efectivamente pagado por el Comprador por el Producto específico que originó la reclamación.
+13.3. Nada en esta Licencia excluye responsabilidades que no puedan ser legalmente excluidas, incluyendo, cuando corresponda, dolo, fraude, negligencia grave o derechos irrenunciables del consumidor.
+
+----------------------------------------------------------------------
+ARTÍCULO 14. INDEMNIDAD
+----------------------------------------------------------------------
+
+14.1. El Comprador se obliga a indemnizar y mantener indemne al Licenciante frente a reclamaciones, daños, costos y gastos razonables (incluidos honorarios legales razonables) que deriven directamente de: (a) incumplimiento de esta Licencia; (b) uso ilegal o no autorizado de los Productos; (c) redistribución no autorizada; o (d) infracción de derechos de terceros causada por el uso indebido del Comprador.
+14.2. Esta indemnidad no aplica en la medida en que la reclamación derive de dolo, fraude o incumplimiento directo del Licenciante no permitido por la Ley Aplicable.
+
+----------------------------------------------------------------------
+ARTÍCULO 15. VIGENCIA Y TERMINACIÓN
+----------------------------------------------------------------------
+
+15.1. Esta Licencia entra en vigor desde la aceptación por el Comprador o desde la Entrega del Producto, lo que ocurra primero.
+15.2. El Licenciante podrá suspender o terminar la licencia, sin derecho a reembolso salvo lo exigido por la Ley Aplicable, si el Comprador incumple esta Licencia, realiza redistribución no autorizada, fraude, Contracargo abusivo o uso ilícito.
+15.3. Tras la terminación, el Comprador debe cesar el uso del Producto y eliminar copias no autorizadas bajo su control, conservando únicamente copias que la ley exija mantener.
+15.4. Las cláusulas que por su naturaleza deban sobrevivir, incluyendo propiedad intelectual, confidencialidad, pagos adeudados, ausencia de garantías, limitación de responsabilidad, indemnidad y ley aplicable, permanecerán vigentes.
+
+----------------------------------------------------------------------
+ARTÍCULO 16. FUERZA MAYOR
+----------------------------------------------------------------------
+
+16.1. Ninguna Parte será responsable por incumplimientos o retrasos causados por eventos fuera de su control razonable, incluyendo fallos de internet, interrupciones eléctricas, desastres, actos de autoridad, conflictos laborales, fallos de terceros o plataformas de pago.
+16.2. La Parte afectada deberá actuar con diligencia razonable para mitigar el impacto y retomar el cumplimiento cuando sea posible.
+
+----------------------------------------------------------------------
+ARTÍCULO 17. CESIÓN
+----------------------------------------------------------------------
+
+17.1. El Comprador no puede ceder, transferir ni sublicenciar esta Licencia o sus derechos sin consentimiento previo y escrito del Licenciante.
+17.2. El Licenciante podrá ceder esta Licencia en caso de reorganización, sucesión o transferencia de proyecto, siempre que se respeten los derechos legales del Comprador.
+
+----------------------------------------------------------------------
+ARTÍCULO 18. NOTIFICACIONES
+----------------------------------------------------------------------
+
+18.1. Las notificaciones legales o comerciales relacionadas con esta Licencia deberán realizarse por Canales Oficiales.
+18.2. El Comprador es responsable de mantener activos y accesibles sus medios de contacto.
+
+----------------------------------------------------------------------
+ARTÍCULO 19. MODIFICACIONES
+----------------------------------------------------------------------
+
+19.1. El Licenciante puede actualizar esta Licencia por motivos legales, técnicos, operativos o comerciales.
+19.2. La versión vigente será la publicada con su fecha de actualización. Los cambios no afectarán retroactivamente compras ya completadas, salvo exigencia legal o cuando el cambio sea más favorable para el Comprador.
+
+----------------------------------------------------------------------
+ARTÍCULO 20. DIVISIBILIDAD, RENUNCIA Y ACUERDO ÍNTEGRO
+----------------------------------------------------------------------
+
+20.1. Si alguna disposición se considera inválida, ilegal o inexigible, las demás conservarán plena vigencia, y la disposición afectada se interpretará en la medida permitida para aproximarse a la intención original.
+20.2. La falta de ejercicio de un derecho no constituye renuncia a él.
+20.3. Esta Licencia, junto con los términos publicados en el sitio y la confirmación de compra aplicable, constituye el acuerdo íntegro entre las Partes respecto de su objeto.
+
+----------------------------------------------------------------------
+ARTÍCULO 21. LEY APLICABLE, CONTROVERSIAS Y DERECHOS DEL CONSUMIDOR
+----------------------------------------------------------------------
+
+21.1. Esta Licencia se interpretará conforme a la Ley Aplicable correspondiente, sin perjuicio de normas imperativas de protección al consumidor que puedan resultar aplicables al Comprador.
+21.2. Antes de iniciar acciones formales, las Partes intentarán resolver la controversia de buena fe mediante contacto directo por Canales Oficiales durante un plazo razonable de 15 días naturales.
+21.3. Si no se logra una resolución, la controversia se someterá a los foros o mecanismos competentes según la Ley Aplicable.
+
+----------------------------------------------------------------------
+ARTÍCULO 22. CONTACTO Y ACEPTACIÓN
+----------------------------------------------------------------------
+
+22.1. Para consultas legales, comerciales, verificación de compra o soporte de entrega:
+      Titular: Jorge Luis Ramirez Lorenzo / Olympus WoW
+      Correo: jorgeluisramirezlorenzo@gmail.com
+      WhatsApp: +53 5816 0709
+      Sitio: https://olympuswow.github.io/
+
+22.2. ACEPTACIÓN DIGITAL / CONSTANCIA
+      Al adquirir, descargar, recibir o utilizar un Producto Digital de Olympus WoW, el Comprador declara:
+
+      [ ] He leído y comprendido la Licencia Comercial, de Uso y Distribución Digital.
+      [ ] Acepto los términos, restricciones, política de reembolsos, limitación de responsabilidad y condiciones de entrega.
+      [ ] Confirmo que soy elegible para la compra, incluyendo la verificación previa cuando se trate de Updates del Repack.
+
+      Nombre / Razón social: __________________________________________
+      Correo / Identificador: _________________________________________
+      Fecha: __________________________________________________________
+      Producto adquirido: _____________________________________________
+      Firma / Aceptación digital: _____________________________________
+
+----------------------------------------------------------------------
+FIN DEL DOCUMENTO
+----------------------------------------------------------------------
