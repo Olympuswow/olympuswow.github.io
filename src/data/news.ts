@@ -10,6 +10,34 @@ export type NewsItem = {
 
 export const news: NewsItem[] = [
   {
+    slug: 'tienda-ingame-interfaz-battlenet',
+    date: '2026-12-04',
+    image: '/assets/news/ingame-store.svg',
+    tag: { es: 'Actualización', en: 'Update' },
+    title: {
+      es: 'Tienda ingame renovada con estilo Battle.net',
+      en: 'In-game store refreshed with a Battle.net-style design',
+    },
+    excerpt: {
+      es: 'Actualizamos la interfaz de la tienda ingame con un diseño más limpio y moderno, inspirado en la tienda de Blizzard Battle.net.',
+      en: 'We updated the in-game store interface with a cleaner, more modern design inspired by the Blizzard Battle.net shop.',
+    },
+    body: {
+      es: [
+        'La tienda ingame de Olympus ha sido actualizada con una nueva interfaz inspirada en el estilo visual de Battle.net y la tienda de Blizzard.',
+        'El cambio trae un aspecto más limpio y moderno, con una presentación más clara de los objetos y una navegación más cómoda para los jugadores dentro del juego.',
+        'Nuestro objetivo es que la experiencia de compra se sienta más familiar, ordenada y agradable, manteniendo la identidad de Olympus en Cataclysm 4.3.4.',
+        'Seguiremos puliendo detalles y añadiendo mejoras visuales para que la tienda ingame se vea y funcione cada vez mejor.',
+      ],
+      en: [
+        'The Olympus in-game store has been updated with a new interface inspired by the visual style of Battle.net and the Blizzard shop.',
+        'The update brings a cleaner, more modern look, with clearer item presentation and more comfortable navigation for players inside the game.',
+        'Our goal is to make the shopping experience feel more familiar, organized, and pleasant while keeping the Olympus identity in Cataclysm 4.3.4.',
+        'We will keep polishing details and adding visual improvements so the in-game store looks and works even better.',
+      ],
+    },
+  },
+  {
     slug: 'battletags-olympus',
     date: '2026-11-30',
     image: '/assets/news/battletags.svg',
