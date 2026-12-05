@@ -64,7 +64,7 @@ export const news: NewsItem[] = [
   {
     slug: 'mercado-negro-olympus',
     date: '2026-11-25',
-    image: '/assets/news/black-market.jpg',
+    image: '/assets/news/black-market.svg',
     tag: { es: 'Sistema', en: 'System' },
     title: { es: 'Nuevo: Mercado Negro en Olympus', en: 'New: Black Market in Olympus' },
     excerpt: {
